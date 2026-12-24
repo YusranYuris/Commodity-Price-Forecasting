@@ -1,0 +1,715 @@
+province,commodity,observations
+Aceh,bawang_merah,783
+Aceh,bawang_putih,783
+Aceh,beras_kualitas_bawah_1,783
+Aceh,beras_kualitas_bawah_2,783
+Aceh,beras_kualitas_medium_1,783
+Aceh,beras_kualitas_medium_2,783
+Aceh,beras_kualitas_super_1,783
+Aceh,beras_kualitas_super_2,783
+Aceh,cabai_merah_besar,783
+Aceh,cabai_merah_keriting,783
+Aceh,cabai_rawit_hijau,783
+Aceh,cabai_rawit_merah,0
+Aceh,daging_ayam,783
+Aceh,daging_sapi_kualitas_1,783
+Aceh,daging_sapi_kualitas_2,783
+Aceh,gula_pasir_kualitas_premium,783
+Aceh,gula_pasir_lokal,783
+Aceh,minyak_goreng_curah,783
+Aceh,minyak_goreng_kemasan_bermerk_1,783
+Aceh,minyak_goreng_kemasan_bermerk_2,783
+Aceh,telur_ayam,783
+Bali,bawang_merah,783
+Bali,bawang_putih,783
+Bali,beras_kualitas_bawah_1,783
+Bali,beras_kualitas_bawah_2,783
+Bali,beras_kualitas_medium_1,783
+Bali,beras_kualitas_medium_2,783
+Bali,beras_kualitas_super_1,783
+Bali,beras_kualitas_super_2,783
+Bali,cabai_merah_besar,783
+Bali,cabai_merah_keriting,783
+Bali,cabai_rawit_hijau,783
+Bali,cabai_rawit_merah,783
+Bali,daging_ayam,783
+Bali,daging_sapi_kualitas_1,783
+Bali,daging_sapi_kualitas_2,783
+Bali,gula_pasir_kualitas_premium,783
+Bali,gula_pasir_lokal,783
+Bali,minyak_goreng_curah,783
+Bali,minyak_goreng_kemasan_bermerk_1,783
+Bali,minyak_goreng_kemasan_bermerk_2,783
+Bali,telur_ayam,783
+Banten,bawang_merah,783
+Banten,bawang_putih,783
+Banten,beras_kualitas_bawah_1,783
+Banten,beras_kualitas_bawah_2,783
+Banten,beras_kualitas_medium_1,783
+Banten,beras_kualitas_medium_2,783
+Banten,beras_kualitas_super_1,783
+Banten,beras_kualitas_super_2,783
+Banten,cabai_merah_besar,783
+Banten,cabai_merah_keriting,783
+Banten,cabai_rawit_hijau,783
+Banten,cabai_rawit_merah,783
+Banten,daging_ayam,783
+Banten,daging_sapi_kualitas_1,783
+Banten,daging_sapi_kualitas_2,783
+Banten,gula_pasir_kualitas_premium,783
+Banten,gula_pasir_lokal,783
+Banten,minyak_goreng_curah,783
+Banten,minyak_goreng_kemasan_bermerk_1,783
+Banten,minyak_goreng_kemasan_bermerk_2,783
+Banten,telur_ayam,783
+Bengkulu,bawang_merah,783
+Bengkulu,bawang_putih,783
+Bengkulu,beras_kualitas_bawah_1,783
+Bengkulu,beras_kualitas_bawah_2,783
+Bengkulu,beras_kualitas_medium_1,783
+Bengkulu,beras_kualitas_medium_2,783
+Bengkulu,beras_kualitas_super_1,783
+Bengkulu,beras_kualitas_super_2,783
+Bengkulu,cabai_merah_besar,783
+Bengkulu,cabai_merah_keriting,783
+Bengkulu,cabai_rawit_hijau,783
+Bengkulu,cabai_rawit_merah,783
+Bengkulu,daging_ayam,783
+Bengkulu,daging_sapi_kualitas_1,783
+Bengkulu,daging_sapi_kualitas_2,783
+Bengkulu,gula_pasir_kualitas_premium,783
+Bengkulu,gula_pasir_lokal,783
+Bengkulu,minyak_goreng_curah,783
+Bengkulu,minyak_goreng_kemasan_bermerk_1,783
+Bengkulu,minyak_goreng_kemasan_bermerk_2,783
+Bengkulu,telur_ayam,783
+DI Yogyakarta,bawang_merah,783
+DI Yogyakarta,bawang_putih,783
+DI Yogyakarta,beras_kualitas_bawah_1,783
+DI Yogyakarta,beras_kualitas_bawah_2,783
+DI Yogyakarta,beras_kualitas_medium_1,783
+DI Yogyakarta,beras_kualitas_medium_2,783
+DI Yogyakarta,beras_kualitas_super_1,783
+DI Yogyakarta,beras_kualitas_super_2,783
+DI Yogyakarta,cabai_merah_besar,783
+DI Yogyakarta,cabai_merah_keriting,783
+DI Yogyakarta,cabai_rawit_hijau,783
+DI Yogyakarta,cabai_rawit_merah,783
+DI Yogyakarta,daging_ayam,783
+DI Yogyakarta,daging_sapi_kualitas_1,783
+DI Yogyakarta,daging_sapi_kualitas_2,783
+DI Yogyakarta,gula_pasir_kualitas_premium,783
+DI Yogyakarta,gula_pasir_lokal,783
+DI Yogyakarta,minyak_goreng_curah,783
+DI Yogyakarta,minyak_goreng_kemasan_bermerk_1,783
+DI Yogyakarta,minyak_goreng_kemasan_bermerk_2,783
+DI Yogyakarta,telur_ayam,783
+DKI Jakarta,bawang_merah,783
+DKI Jakarta,bawang_putih,783
+DKI Jakarta,beras_kualitas_bawah_1,783
+DKI Jakarta,beras_kualitas_bawah_2,783
+DKI Jakarta,beras_kualitas_medium_1,783
+DKI Jakarta,beras_kualitas_medium_2,783
+DKI Jakarta,beras_kualitas_super_1,783
+DKI Jakarta,beras_kualitas_super_2,783
+DKI Jakarta,cabai_merah_besar,783
+DKI Jakarta,cabai_merah_keriting,783
+DKI Jakarta,cabai_rawit_hijau,783
+DKI Jakarta,cabai_rawit_merah,783
+DKI Jakarta,daging_ayam,783
+DKI Jakarta,daging_sapi_kualitas_1,783
+DKI Jakarta,daging_sapi_kualitas_2,783
+DKI Jakarta,gula_pasir_kualitas_premium,783
+DKI Jakarta,gula_pasir_lokal,783
+DKI Jakarta,minyak_goreng_curah,783
+DKI Jakarta,minyak_goreng_kemasan_bermerk_1,783
+DKI Jakarta,minyak_goreng_kemasan_bermerk_2,783
+DKI Jakarta,telur_ayam,783
+Gorontalo,bawang_merah,783
+Gorontalo,bawang_putih,783
+Gorontalo,beras_kualitas_bawah_1,0
+Gorontalo,beras_kualitas_bawah_2,0
+Gorontalo,beras_kualitas_medium_1,783
+Gorontalo,beras_kualitas_medium_2,0
+Gorontalo,beras_kualitas_super_1,783
+Gorontalo,beras_kualitas_super_2,0
+Gorontalo,cabai_merah_besar,0
+Gorontalo,cabai_merah_keriting,783
+Gorontalo,cabai_rawit_hijau,0
+Gorontalo,cabai_rawit_merah,783
+Gorontalo,daging_ayam,783
+Gorontalo,daging_sapi_kualitas_1,783
+Gorontalo,daging_sapi_kualitas_2,783
+Gorontalo,gula_pasir_kualitas_premium,783
+Gorontalo,gula_pasir_lokal,783
+Gorontalo,minyak_goreng_curah,783
+Gorontalo,minyak_goreng_kemasan_bermerk_1,783
+Gorontalo,minyak_goreng_kemasan_bermerk_2,783
+Gorontalo,telur_ayam,783
+Jambi,bawang_merah,783
+Jambi,bawang_putih,783
+Jambi,beras_kualitas_bawah_1,783
+Jambi,beras_kualitas_bawah_2,783
+Jambi,beras_kualitas_medium_1,783
+Jambi,beras_kualitas_medium_2,783
+Jambi,beras_kualitas_super_1,783
+Jambi,beras_kualitas_super_2,783
+Jambi,cabai_merah_besar,783
+Jambi,cabai_merah_keriting,783
+Jambi,cabai_rawit_hijau,783
+Jambi,cabai_rawit_merah,783
+Jambi,daging_ayam,783
+Jambi,daging_sapi_kualitas_1,783
+Jambi,daging_sapi_kualitas_2,0
+Jambi,gula_pasir_kualitas_premium,783
+Jambi,gula_pasir_lokal,783
+Jambi,minyak_goreng_curah,783
+Jambi,minyak_goreng_kemasan_bermerk_1,783
+Jambi,minyak_goreng_kemasan_bermerk_2,783
+Jambi,telur_ayam,783
+Jawa Barat,bawang_merah,783
+Jawa Barat,bawang_putih,783
+Jawa Barat,beras_kualitas_bawah_1,783
+Jawa Barat,beras_kualitas_bawah_2,783
+Jawa Barat,beras_kualitas_medium_1,783
+Jawa Barat,beras_kualitas_medium_2,783
+Jawa Barat,beras_kualitas_super_1,783
+Jawa Barat,beras_kualitas_super_2,783
+Jawa Barat,cabai_merah_besar,783
+Jawa Barat,cabai_merah_keriting,783
+Jawa Barat,cabai_rawit_hijau,783
+Jawa Barat,cabai_rawit_merah,783
+Jawa Barat,daging_ayam,783
+Jawa Barat,daging_sapi_kualitas_1,783
+Jawa Barat,daging_sapi_kualitas_2,783
+Jawa Barat,gula_pasir_kualitas_premium,783
+Jawa Barat,gula_pasir_lokal,783
+Jawa Barat,minyak_goreng_curah,783
+Jawa Barat,minyak_goreng_kemasan_bermerk_1,783
+Jawa Barat,minyak_goreng_kemasan_bermerk_2,783
+Jawa Barat,telur_ayam,783
+Jawa Tengah,bawang_merah,783
+Jawa Tengah,bawang_putih,783
+Jawa Tengah,beras_kualitas_bawah_1,783
+Jawa Tengah,beras_kualitas_bawah_2,783
+Jawa Tengah,beras_kualitas_medium_1,783
+Jawa Tengah,beras_kualitas_medium_2,783
+Jawa Tengah,beras_kualitas_super_1,783
+Jawa Tengah,beras_kualitas_super_2,783
+Jawa Tengah,cabai_merah_besar,783
+Jawa Tengah,cabai_merah_keriting,783
+Jawa Tengah,cabai_rawit_hijau,783
+Jawa Tengah,cabai_rawit_merah,783
+Jawa Tengah,daging_ayam,783
+Jawa Tengah,daging_sapi_kualitas_1,783
+Jawa Tengah,daging_sapi_kualitas_2,783
+Jawa Tengah,gula_pasir_kualitas_premium,783
+Jawa Tengah,gula_pasir_lokal,783
+Jawa Tengah,minyak_goreng_curah,783
+Jawa Tengah,minyak_goreng_kemasan_bermerk_1,783
+Jawa Tengah,minyak_goreng_kemasan_bermerk_2,783
+Jawa Tengah,telur_ayam,783
+Jawa Timur,bawang_merah,783
+Jawa Timur,bawang_putih,783
+Jawa Timur,beras_kualitas_bawah_1,783
+Jawa Timur,beras_kualitas_bawah_2,783
+Jawa Timur,beras_kualitas_medium_1,783
+Jawa Timur,beras_kualitas_medium_2,783
+Jawa Timur,beras_kualitas_super_1,783
+Jawa Timur,beras_kualitas_super_2,783
+Jawa Timur,cabai_merah_besar,783
+Jawa Timur,cabai_merah_keriting,783
+Jawa Timur,cabai_rawit_hijau,783
+Jawa Timur,cabai_rawit_merah,783
+Jawa Timur,daging_ayam,783
+Jawa Timur,daging_sapi_kualitas_1,783
+Jawa Timur,daging_sapi_kualitas_2,783
+Jawa Timur,gula_pasir_kualitas_premium,783
+Jawa Timur,gula_pasir_lokal,783
+Jawa Timur,minyak_goreng_curah,783
+Jawa Timur,minyak_goreng_kemasan_bermerk_1,783
+Jawa Timur,minyak_goreng_kemasan_bermerk_2,783
+Jawa Timur,telur_ayam,783
+Kalimantan Barat,bawang_merah,783
+Kalimantan Barat,bawang_putih,783
+Kalimantan Barat,beras_kualitas_bawah_1,783
+Kalimantan Barat,beras_kualitas_bawah_2,783
+Kalimantan Barat,beras_kualitas_medium_1,783
+Kalimantan Barat,beras_kualitas_medium_2,783
+Kalimantan Barat,beras_kualitas_super_1,783
+Kalimantan Barat,beras_kualitas_super_2,783
+Kalimantan Barat,cabai_merah_besar,783
+Kalimantan Barat,cabai_merah_keriting,783
+Kalimantan Barat,cabai_rawit_hijau,783
+Kalimantan Barat,cabai_rawit_merah,783
+Kalimantan Barat,daging_ayam,783
+Kalimantan Barat,daging_sapi_kualitas_1,783
+Kalimantan Barat,daging_sapi_kualitas_2,783
+Kalimantan Barat,gula_pasir_kualitas_premium,783
+Kalimantan Barat,gula_pasir_lokal,783
+Kalimantan Barat,minyak_goreng_curah,783
+Kalimantan Barat,minyak_goreng_kemasan_bermerk_1,783
+Kalimantan Barat,minyak_goreng_kemasan_bermerk_2,783
+Kalimantan Barat,telur_ayam,783
+Kalimantan Selatan,bawang_merah,783
+Kalimantan Selatan,bawang_putih,783
+Kalimantan Selatan,beras_kualitas_bawah_1,783
+Kalimantan Selatan,beras_kualitas_bawah_2,783
+Kalimantan Selatan,beras_kualitas_medium_1,783
+Kalimantan Selatan,beras_kualitas_medium_2,783
+Kalimantan Selatan,beras_kualitas_super_1,783
+Kalimantan Selatan,beras_kualitas_super_2,783
+Kalimantan Selatan,cabai_merah_besar,783
+Kalimantan Selatan,cabai_merah_keriting,783
+Kalimantan Selatan,cabai_rawit_hijau,783
+Kalimantan Selatan,cabai_rawit_merah,783
+Kalimantan Selatan,daging_ayam,783
+Kalimantan Selatan,daging_sapi_kualitas_1,783
+Kalimantan Selatan,daging_sapi_kualitas_2,783
+Kalimantan Selatan,gula_pasir_kualitas_premium,783
+Kalimantan Selatan,gula_pasir_lokal,783
+Kalimantan Selatan,minyak_goreng_curah,783
+Kalimantan Selatan,minyak_goreng_kemasan_bermerk_1,783
+Kalimantan Selatan,minyak_goreng_kemasan_bermerk_2,783
+Kalimantan Selatan,telur_ayam,783
+Kalimantan Tengah,bawang_merah,783
+Kalimantan Tengah,bawang_putih,783
+Kalimantan Tengah,beras_kualitas_bawah_1,783
+Kalimantan Tengah,beras_kualitas_bawah_2,783
+Kalimantan Tengah,beras_kualitas_medium_1,783
+Kalimantan Tengah,beras_kualitas_medium_2,783
+Kalimantan Tengah,beras_kualitas_super_1,783
+Kalimantan Tengah,beras_kualitas_super_2,783
+Kalimantan Tengah,cabai_merah_besar,783
+Kalimantan Tengah,cabai_merah_keriting,783
+Kalimantan Tengah,cabai_rawit_hijau,783
+Kalimantan Tengah,cabai_rawit_merah,783
+Kalimantan Tengah,daging_ayam,783
+Kalimantan Tengah,daging_sapi_kualitas_1,783
+Kalimantan Tengah,daging_sapi_kualitas_2,783
+Kalimantan Tengah,gula_pasir_kualitas_premium,783
+Kalimantan Tengah,gula_pasir_lokal,783
+Kalimantan Tengah,minyak_goreng_curah,783
+Kalimantan Tengah,minyak_goreng_kemasan_bermerk_1,783
+Kalimantan Tengah,minyak_goreng_kemasan_bermerk_2,783
+Kalimantan Tengah,telur_ayam,783
+Kalimantan Timur,bawang_merah,783
+Kalimantan Timur,bawang_putih,783
+Kalimantan Timur,beras_kualitas_bawah_1,783
+Kalimantan Timur,beras_kualitas_bawah_2,783
+Kalimantan Timur,beras_kualitas_medium_1,783
+Kalimantan Timur,beras_kualitas_medium_2,783
+Kalimantan Timur,beras_kualitas_super_1,783
+Kalimantan Timur,beras_kualitas_super_2,783
+Kalimantan Timur,cabai_merah_besar,783
+Kalimantan Timur,cabai_merah_keriting,783
+Kalimantan Timur,cabai_rawit_hijau,783
+Kalimantan Timur,cabai_rawit_merah,783
+Kalimantan Timur,daging_ayam,783
+Kalimantan Timur,daging_sapi_kualitas_1,783
+Kalimantan Timur,daging_sapi_kualitas_2,783
+Kalimantan Timur,gula_pasir_kualitas_premium,783
+Kalimantan Timur,gula_pasir_lokal,783
+Kalimantan Timur,minyak_goreng_curah,783
+Kalimantan Timur,minyak_goreng_kemasan_bermerk_1,783
+Kalimantan Timur,minyak_goreng_kemasan_bermerk_2,783
+Kalimantan Timur,telur_ayam,783
+Kalimantan Utara,bawang_merah,783
+Kalimantan Utara,bawang_putih,783
+Kalimantan Utara,beras_kualitas_bawah_1,783
+Kalimantan Utara,beras_kualitas_bawah_2,783
+Kalimantan Utara,beras_kualitas_medium_1,783
+Kalimantan Utara,beras_kualitas_medium_2,783
+Kalimantan Utara,beras_kualitas_super_1,783
+Kalimantan Utara,beras_kualitas_super_2,783
+Kalimantan Utara,cabai_merah_besar,783
+Kalimantan Utara,cabai_merah_keriting,783
+Kalimantan Utara,cabai_rawit_hijau,783
+Kalimantan Utara,cabai_rawit_merah,783
+Kalimantan Utara,daging_ayam,783
+Kalimantan Utara,daging_sapi_kualitas_1,783
+Kalimantan Utara,daging_sapi_kualitas_2,783
+Kalimantan Utara,gula_pasir_kualitas_premium,783
+Kalimantan Utara,gula_pasir_lokal,783
+Kalimantan Utara,minyak_goreng_curah,783
+Kalimantan Utara,minyak_goreng_kemasan_bermerk_1,783
+Kalimantan Utara,minyak_goreng_kemasan_bermerk_2,783
+Kalimantan Utara,telur_ayam,783
+Kepulauan Bangka Belitung,bawang_merah,783
+Kepulauan Bangka Belitung,bawang_putih,783
+Kepulauan Bangka Belitung,beras_kualitas_bawah_1,783
+Kepulauan Bangka Belitung,beras_kualitas_bawah_2,783
+Kepulauan Bangka Belitung,beras_kualitas_medium_1,783
+Kepulauan Bangka Belitung,beras_kualitas_medium_2,783
+Kepulauan Bangka Belitung,beras_kualitas_super_1,783
+Kepulauan Bangka Belitung,beras_kualitas_super_2,783
+Kepulauan Bangka Belitung,cabai_merah_besar,0
+Kepulauan Bangka Belitung,cabai_merah_keriting,783
+Kepulauan Bangka Belitung,cabai_rawit_hijau,783
+Kepulauan Bangka Belitung,cabai_rawit_merah,783
+Kepulauan Bangka Belitung,daging_ayam,783
+Kepulauan Bangka Belitung,daging_sapi_kualitas_1,783
+Kepulauan Bangka Belitung,daging_sapi_kualitas_2,783
+Kepulauan Bangka Belitung,gula_pasir_kualitas_premium,783
+Kepulauan Bangka Belitung,gula_pasir_lokal,783
+Kepulauan Bangka Belitung,minyak_goreng_curah,0
+Kepulauan Bangka Belitung,minyak_goreng_kemasan_bermerk_1,783
+Kepulauan Bangka Belitung,minyak_goreng_kemasan_bermerk_2,783
+Kepulauan Bangka Belitung,telur_ayam,783
+Kepulauan Riau,bawang_merah,783
+Kepulauan Riau,bawang_putih,783
+Kepulauan Riau,beras_kualitas_bawah_1,783
+Kepulauan Riau,beras_kualitas_bawah_2,783
+Kepulauan Riau,beras_kualitas_medium_1,783
+Kepulauan Riau,beras_kualitas_medium_2,783
+Kepulauan Riau,beras_kualitas_super_1,783
+Kepulauan Riau,beras_kualitas_super_2,783
+Kepulauan Riau,cabai_merah_besar,0
+Kepulauan Riau,cabai_merah_keriting,783
+Kepulauan Riau,cabai_rawit_hijau,783
+Kepulauan Riau,cabai_rawit_merah,783
+Kepulauan Riau,daging_ayam,783
+Kepulauan Riau,daging_sapi_kualitas_1,783
+Kepulauan Riau,daging_sapi_kualitas_2,783
+Kepulauan Riau,gula_pasir_kualitas_premium,783
+Kepulauan Riau,gula_pasir_lokal,783
+Kepulauan Riau,minyak_goreng_curah,783
+Kepulauan Riau,minyak_goreng_kemasan_bermerk_1,783
+Kepulauan Riau,minyak_goreng_kemasan_bermerk_2,783
+Kepulauan Riau,telur_ayam,783
+Lampung,bawang_merah,783
+Lampung,bawang_putih,783
+Lampung,beras_kualitas_bawah_1,783
+Lampung,beras_kualitas_bawah_2,783
+Lampung,beras_kualitas_medium_1,783
+Lampung,beras_kualitas_medium_2,783
+Lampung,beras_kualitas_super_1,783
+Lampung,beras_kualitas_super_2,783
+Lampung,cabai_merah_besar,783
+Lampung,cabai_merah_keriting,783
+Lampung,cabai_rawit_hijau,783
+Lampung,cabai_rawit_merah,783
+Lampung,daging_ayam,783
+Lampung,daging_sapi_kualitas_1,783
+Lampung,daging_sapi_kualitas_2,783
+Lampung,gula_pasir_kualitas_premium,783
+Lampung,gula_pasir_lokal,783
+Lampung,minyak_goreng_curah,783
+Lampung,minyak_goreng_kemasan_bermerk_1,783
+Lampung,minyak_goreng_kemasan_bermerk_2,783
+Lampung,telur_ayam,783
+Maluku,bawang_merah,783
+Maluku,bawang_putih,783
+Maluku,beras_kualitas_bawah_1,783
+Maluku,beras_kualitas_bawah_2,783
+Maluku,beras_kualitas_medium_1,783
+Maluku,beras_kualitas_medium_2,783
+Maluku,beras_kualitas_super_1,783
+Maluku,beras_kualitas_super_2,783
+Maluku,cabai_merah_besar,783
+Maluku,cabai_merah_keriting,783
+Maluku,cabai_rawit_hijau,783
+Maluku,cabai_rawit_merah,783
+Maluku,daging_ayam,783
+Maluku,daging_sapi_kualitas_1,783
+Maluku,daging_sapi_kualitas_2,783
+Maluku,gula_pasir_kualitas_premium,783
+Maluku,gula_pasir_lokal,783
+Maluku,minyak_goreng_curah,0
+Maluku,minyak_goreng_kemasan_bermerk_1,783
+Maluku,minyak_goreng_kemasan_bermerk_2,783
+Maluku,telur_ayam,783
+Maluku Utara,bawang_merah,783
+Maluku Utara,bawang_putih,783
+Maluku Utara,beras_kualitas_bawah_1,783
+Maluku Utara,beras_kualitas_bawah_2,783
+Maluku Utara,beras_kualitas_medium_1,783
+Maluku Utara,beras_kualitas_medium_2,783
+Maluku Utara,beras_kualitas_super_1,783
+Maluku Utara,beras_kualitas_super_2,783
+Maluku Utara,cabai_merah_besar,783
+Maluku Utara,cabai_merah_keriting,783
+Maluku Utara,cabai_rawit_hijau,783
+Maluku Utara,cabai_rawit_merah,783
+Maluku Utara,daging_ayam,783
+Maluku Utara,daging_sapi_kualitas_1,783
+Maluku Utara,daging_sapi_kualitas_2,0
+Maluku Utara,gula_pasir_kualitas_premium,783
+Maluku Utara,gula_pasir_lokal,783
+Maluku Utara,minyak_goreng_curah,783
+Maluku Utara,minyak_goreng_kemasan_bermerk_1,783
+Maluku Utara,minyak_goreng_kemasan_bermerk_2,783
+Maluku Utara,telur_ayam,783
+Nusa Tenggara Barat,bawang_merah,783
+Nusa Tenggara Barat,bawang_putih,783
+Nusa Tenggara Barat,beras_kualitas_bawah_1,783
+Nusa Tenggara Barat,beras_kualitas_bawah_2,783
+Nusa Tenggara Barat,beras_kualitas_medium_1,783
+Nusa Tenggara Barat,beras_kualitas_medium_2,783
+Nusa Tenggara Barat,beras_kualitas_super_1,783
+Nusa Tenggara Barat,beras_kualitas_super_2,783
+Nusa Tenggara Barat,cabai_merah_besar,783
+Nusa Tenggara Barat,cabai_merah_keriting,783
+Nusa Tenggara Barat,cabai_rawit_hijau,783
+Nusa Tenggara Barat,cabai_rawit_merah,783
+Nusa Tenggara Barat,daging_ayam,783
+Nusa Tenggara Barat,daging_sapi_kualitas_1,783
+Nusa Tenggara Barat,daging_sapi_kualitas_2,783
+Nusa Tenggara Barat,gula_pasir_kualitas_premium,783
+Nusa Tenggara Barat,gula_pasir_lokal,783
+Nusa Tenggara Barat,minyak_goreng_curah,783
+Nusa Tenggara Barat,minyak_goreng_kemasan_bermerk_1,783
+Nusa Tenggara Barat,minyak_goreng_kemasan_bermerk_2,783
+Nusa Tenggara Barat,telur_ayam,783
+Nusa Tenggara Timur,bawang_merah,783
+Nusa Tenggara Timur,bawang_putih,783
+Nusa Tenggara Timur,beras_kualitas_bawah_1,783
+Nusa Tenggara Timur,beras_kualitas_bawah_2,783
+Nusa Tenggara Timur,beras_kualitas_medium_1,783
+Nusa Tenggara Timur,beras_kualitas_medium_2,783
+Nusa Tenggara Timur,beras_kualitas_super_1,783
+Nusa Tenggara Timur,beras_kualitas_super_2,783
+Nusa Tenggara Timur,cabai_merah_besar,783
+Nusa Tenggara Timur,cabai_merah_keriting,783
+Nusa Tenggara Timur,cabai_rawit_hijau,783
+Nusa Tenggara Timur,cabai_rawit_merah,783
+Nusa Tenggara Timur,daging_ayam,783
+Nusa Tenggara Timur,daging_sapi_kualitas_1,783
+Nusa Tenggara Timur,daging_sapi_kualitas_2,783
+Nusa Tenggara Timur,gula_pasir_kualitas_premium,783
+Nusa Tenggara Timur,gula_pasir_lokal,783
+Nusa Tenggara Timur,minyak_goreng_curah,783
+Nusa Tenggara Timur,minyak_goreng_kemasan_bermerk_1,783
+Nusa Tenggara Timur,minyak_goreng_kemasan_bermerk_2,783
+Nusa Tenggara Timur,telur_ayam,783
+Papua,bawang_merah,783
+Papua,bawang_putih,783
+Papua,beras_kualitas_bawah_1,783
+Papua,beras_kualitas_bawah_2,783
+Papua,beras_kualitas_medium_1,783
+Papua,beras_kualitas_medium_2,783
+Papua,beras_kualitas_super_1,783
+Papua,beras_kualitas_super_2,783
+Papua,cabai_merah_besar,783
+Papua,cabai_merah_keriting,783
+Papua,cabai_rawit_hijau,783
+Papua,cabai_rawit_merah,783
+Papua,daging_ayam,783
+Papua,daging_sapi_kualitas_1,783
+Papua,daging_sapi_kualitas_2,783
+Papua,gula_pasir_kualitas_premium,783
+Papua,gula_pasir_lokal,783
+Papua,minyak_goreng_curah,783
+Papua,minyak_goreng_kemasan_bermerk_1,783
+Papua,minyak_goreng_kemasan_bermerk_2,783
+Papua,telur_ayam,783
+Papua Barat,bawang_merah,783
+Papua Barat,bawang_putih,783
+Papua Barat,beras_kualitas_bawah_1,783
+Papua Barat,beras_kualitas_bawah_2,783
+Papua Barat,beras_kualitas_medium_1,783
+Papua Barat,beras_kualitas_medium_2,783
+Papua Barat,beras_kualitas_super_1,783
+Papua Barat,beras_kualitas_super_2,783
+Papua Barat,cabai_merah_besar,783
+Papua Barat,cabai_merah_keriting,783
+Papua Barat,cabai_rawit_hijau,783
+Papua Barat,cabai_rawit_merah,783
+Papua Barat,daging_ayam,783
+Papua Barat,daging_sapi_kualitas_1,783
+Papua Barat,daging_sapi_kualitas_2,783
+Papua Barat,gula_pasir_kualitas_premium,783
+Papua Barat,gula_pasir_lokal,783
+Papua Barat,minyak_goreng_curah,0
+Papua Barat,minyak_goreng_kemasan_bermerk_1,783
+Papua Barat,minyak_goreng_kemasan_bermerk_2,783
+Papua Barat,telur_ayam,783
+Riau,bawang_merah,783
+Riau,bawang_putih,783
+Riau,beras_kualitas_bawah_1,783
+Riau,beras_kualitas_bawah_2,783
+Riau,beras_kualitas_medium_1,783
+Riau,beras_kualitas_medium_2,783
+Riau,beras_kualitas_super_1,783
+Riau,beras_kualitas_super_2,783
+Riau,cabai_merah_besar,783
+Riau,cabai_merah_keriting,783
+Riau,cabai_rawit_hijau,783
+Riau,cabai_rawit_merah,783
+Riau,daging_ayam,783
+Riau,daging_sapi_kualitas_1,783
+Riau,daging_sapi_kualitas_2,783
+Riau,gula_pasir_kualitas_premium,783
+Riau,gula_pasir_lokal,783
+Riau,minyak_goreng_curah,783
+Riau,minyak_goreng_kemasan_bermerk_1,783
+Riau,minyak_goreng_kemasan_bermerk_2,783
+Riau,telur_ayam,783
+Sulawesi Barat,bawang_merah,783
+Sulawesi Barat,bawang_putih,783
+Sulawesi Barat,beras_kualitas_bawah_1,783
+Sulawesi Barat,beras_kualitas_bawah_2,783
+Sulawesi Barat,beras_kualitas_medium_1,783
+Sulawesi Barat,beras_kualitas_medium_2,783
+Sulawesi Barat,beras_kualitas_super_1,783
+Sulawesi Barat,beras_kualitas_super_2,783
+Sulawesi Barat,cabai_merah_besar,783
+Sulawesi Barat,cabai_merah_keriting,783
+Sulawesi Barat,cabai_rawit_hijau,783
+Sulawesi Barat,cabai_rawit_merah,783
+Sulawesi Barat,daging_ayam,783
+Sulawesi Barat,daging_sapi_kualitas_1,783
+Sulawesi Barat,daging_sapi_kualitas_2,783
+Sulawesi Barat,gula_pasir_kualitas_premium,783
+Sulawesi Barat,gula_pasir_lokal,783
+Sulawesi Barat,minyak_goreng_curah,783
+Sulawesi Barat,minyak_goreng_kemasan_bermerk_1,783
+Sulawesi Barat,minyak_goreng_kemasan_bermerk_2,783
+Sulawesi Barat,telur_ayam,783
+Sulawesi Selatan,bawang_merah,783
+Sulawesi Selatan,bawang_putih,783
+Sulawesi Selatan,beras_kualitas_bawah_1,783
+Sulawesi Selatan,beras_kualitas_bawah_2,783
+Sulawesi Selatan,beras_kualitas_medium_1,783
+Sulawesi Selatan,beras_kualitas_medium_2,783
+Sulawesi Selatan,beras_kualitas_super_1,783
+Sulawesi Selatan,beras_kualitas_super_2,783
+Sulawesi Selatan,cabai_merah_besar,783
+Sulawesi Selatan,cabai_merah_keriting,783
+Sulawesi Selatan,cabai_rawit_hijau,783
+Sulawesi Selatan,cabai_rawit_merah,783
+Sulawesi Selatan,daging_ayam,783
+Sulawesi Selatan,daging_sapi_kualitas_1,783
+Sulawesi Selatan,daging_sapi_kualitas_2,783
+Sulawesi Selatan,gula_pasir_kualitas_premium,783
+Sulawesi Selatan,gula_pasir_lokal,783
+Sulawesi Selatan,minyak_goreng_curah,783
+Sulawesi Selatan,minyak_goreng_kemasan_bermerk_1,783
+Sulawesi Selatan,minyak_goreng_kemasan_bermerk_2,783
+Sulawesi Selatan,telur_ayam,783
+Sulawesi Tengah,bawang_merah,783
+Sulawesi Tengah,bawang_putih,783
+Sulawesi Tengah,beras_kualitas_bawah_1,783
+Sulawesi Tengah,beras_kualitas_bawah_2,783
+Sulawesi Tengah,beras_kualitas_medium_1,783
+Sulawesi Tengah,beras_kualitas_medium_2,783
+Sulawesi Tengah,beras_kualitas_super_1,783
+Sulawesi Tengah,beras_kualitas_super_2,783
+Sulawesi Tengah,cabai_merah_besar,783
+Sulawesi Tengah,cabai_merah_keriting,783
+Sulawesi Tengah,cabai_rawit_hijau,783
+Sulawesi Tengah,cabai_rawit_merah,783
+Sulawesi Tengah,daging_ayam,783
+Sulawesi Tengah,daging_sapi_kualitas_1,783
+Sulawesi Tengah,daging_sapi_kualitas_2,783
+Sulawesi Tengah,gula_pasir_kualitas_premium,783
+Sulawesi Tengah,gula_pasir_lokal,783
+Sulawesi Tengah,minyak_goreng_curah,783
+Sulawesi Tengah,minyak_goreng_kemasan_bermerk_1,783
+Sulawesi Tengah,minyak_goreng_kemasan_bermerk_2,783
+Sulawesi Tengah,telur_ayam,783
+Sulawesi Tenggara,bawang_merah,783
+Sulawesi Tenggara,bawang_putih,783
+Sulawesi Tenggara,beras_kualitas_bawah_1,783
+Sulawesi Tenggara,beras_kualitas_bawah_2,783
+Sulawesi Tenggara,beras_kualitas_medium_1,783
+Sulawesi Tenggara,beras_kualitas_medium_2,783
+Sulawesi Tenggara,beras_kualitas_super_1,783
+Sulawesi Tenggara,beras_kualitas_super_2,783
+Sulawesi Tenggara,cabai_merah_besar,783
+Sulawesi Tenggara,cabai_merah_keriting,783
+Sulawesi Tenggara,cabai_rawit_hijau,783
+Sulawesi Tenggara,cabai_rawit_merah,783
+Sulawesi Tenggara,daging_ayam,783
+Sulawesi Tenggara,daging_sapi_kualitas_1,783
+Sulawesi Tenggara,daging_sapi_kualitas_2,783
+Sulawesi Tenggara,gula_pasir_kualitas_premium,783
+Sulawesi Tenggara,gula_pasir_lokal,783
+Sulawesi Tenggara,minyak_goreng_curah,783
+Sulawesi Tenggara,minyak_goreng_kemasan_bermerk_1,783
+Sulawesi Tenggara,minyak_goreng_kemasan_bermerk_2,783
+Sulawesi Tenggara,telur_ayam,783
+Sulawesi Utara,bawang_merah,783
+Sulawesi Utara,bawang_putih,783
+Sulawesi Utara,beras_kualitas_bawah_1,783
+Sulawesi Utara,beras_kualitas_bawah_2,783
+Sulawesi Utara,beras_kualitas_medium_1,783
+Sulawesi Utara,beras_kualitas_medium_2,783
+Sulawesi Utara,beras_kualitas_super_1,783
+Sulawesi Utara,beras_kualitas_super_2,783
+Sulawesi Utara,cabai_merah_besar,0
+Sulawesi Utara,cabai_merah_keriting,783
+Sulawesi Utara,cabai_rawit_hijau,783
+Sulawesi Utara,cabai_rawit_merah,783
+Sulawesi Utara,daging_ayam,783
+Sulawesi Utara,daging_sapi_kualitas_1,783
+Sulawesi Utara,daging_sapi_kualitas_2,783
+Sulawesi Utara,gula_pasir_kualitas_premium,783
+Sulawesi Utara,gula_pasir_lokal,783
+Sulawesi Utara,minyak_goreng_curah,783
+Sulawesi Utara,minyak_goreng_kemasan_bermerk_1,783
+Sulawesi Utara,minyak_goreng_kemasan_bermerk_2,783
+Sulawesi Utara,telur_ayam,783
+Sumatera Barat,bawang_merah,783
+Sumatera Barat,bawang_putih,783
+Sumatera Barat,beras_kualitas_bawah_1,783
+Sumatera Barat,beras_kualitas_bawah_2,783
+Sumatera Barat,beras_kualitas_medium_1,783
+Sumatera Barat,beras_kualitas_medium_2,783
+Sumatera Barat,beras_kualitas_super_1,783
+Sumatera Barat,beras_kualitas_super_2,783
+Sumatera Barat,cabai_merah_besar,0
+Sumatera Barat,cabai_merah_keriting,783
+Sumatera Barat,cabai_rawit_hijau,783
+Sumatera Barat,cabai_rawit_merah,0
+Sumatera Barat,daging_ayam,783
+Sumatera Barat,daging_sapi_kualitas_1,783
+Sumatera Barat,daging_sapi_kualitas_2,783
+Sumatera Barat,gula_pasir_kualitas_premium,783
+Sumatera Barat,gula_pasir_lokal,783
+Sumatera Barat,minyak_goreng_curah,783
+Sumatera Barat,minyak_goreng_kemasan_bermerk_1,783
+Sumatera Barat,minyak_goreng_kemasan_bermerk_2,783
+Sumatera Barat,telur_ayam,783
+Sumatera Selatan,bawang_merah,783
+Sumatera Selatan,bawang_putih,783
+Sumatera Selatan,beras_kualitas_bawah_1,783
+Sumatera Selatan,beras_kualitas_bawah_2,783
+Sumatera Selatan,beras_kualitas_medium_1,783
+Sumatera Selatan,beras_kualitas_medium_2,783
+Sumatera Selatan,beras_kualitas_super_1,783
+Sumatera Selatan,beras_kualitas_super_2,783
+Sumatera Selatan,cabai_merah_besar,783
+Sumatera Selatan,cabai_merah_keriting,783
+Sumatera Selatan,cabai_rawit_hijau,783
+Sumatera Selatan,cabai_rawit_merah,783
+Sumatera Selatan,daging_ayam,783
+Sumatera Selatan,daging_sapi_kualitas_1,783
+Sumatera Selatan,daging_sapi_kualitas_2,783
+Sumatera Selatan,gula_pasir_kualitas_premium,783
+Sumatera Selatan,gula_pasir_lokal,783
+Sumatera Selatan,minyak_goreng_curah,783
+Sumatera Selatan,minyak_goreng_kemasan_bermerk_1,783
+Sumatera Selatan,minyak_goreng_kemasan_bermerk_2,783
+Sumatera Selatan,telur_ayam,783
+Sumatera Utara,bawang_merah,783
+Sumatera Utara,bawang_putih,783
+Sumatera Utara,beras_kualitas_bawah_1,783
+Sumatera Utara,beras_kualitas_bawah_2,783
+Sumatera Utara,beras_kualitas_medium_1,783
+Sumatera Utara,beras_kualitas_medium_2,783
+Sumatera Utara,beras_kualitas_super_1,783
+Sumatera Utara,beras_kualitas_super_2,783
+Sumatera Utara,cabai_merah_besar,0
+Sumatera Utara,cabai_merah_keriting,783
+Sumatera Utara,cabai_rawit_hijau,783
+Sumatera Utara,cabai_rawit_merah,783
+Sumatera Utara,daging_ayam,783
+Sumatera Utara,daging_sapi_kualitas_1,783
+Sumatera Utara,daging_sapi_kualitas_2,783
+Sumatera Utara,gula_pasir_kualitas_premium,783
+Sumatera Utara,gula_pasir_lokal,783
+Sumatera Utara,minyak_goreng_curah,783
+Sumatera Utara,minyak_goreng_kemasan_bermerk_1,783
+Sumatera Utara,minyak_goreng_kemasan_bermerk_2,783
+Sumatera Utara,telur_ayam,783

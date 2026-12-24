@@ -1,0 +1,697 @@
+province,commodity,market_type,observations,observed_prices,imputed_prices,remaining_missing,last_observed_date,observed_pct
+Aceh,bawang_merah,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,bawang_putih,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,beras_kualitas_bawah_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,beras_kualitas_bawah_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,beras_kualitas_medium_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,beras_kualitas_medium_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,beras_kualitas_super_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,beras_kualitas_super_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,cabai_merah_besar,pasar_tradisional,783,366,9,408,2026-12-22,46.74329501915709
+Aceh,cabai_merah_keriting,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,cabai_rawit_hijau,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,daging_ayam,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,daging_sapi_kualitas_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,daging_sapi_kualitas_2,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Aceh,gula_pasir_kualitas_premium,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,gula_pasir_lokal,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,minyak_goreng_curah,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Aceh,telur_ayam,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Bali,bawang_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,bawang_putih,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,beras_kualitas_bawah_1,pasar_tradisional,783,342,0,441,2026-12-22,43.67816091954023
+Bali,beras_kualitas_bawah_2,pasar_tradisional,783,342,0,441,2026-12-22,43.67816091954023
+Bali,beras_kualitas_medium_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,beras_kualitas_medium_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,beras_kualitas_super_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,beras_kualitas_super_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,cabai_merah_besar,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,cabai_merah_keriting,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,cabai_rawit_hijau,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,cabai_rawit_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,daging_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,daging_sapi_kualitas_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,daging_sapi_kualitas_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,gula_pasir_kualitas_premium,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,gula_pasir_lokal,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,minyak_goreng_curah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Bali,telur_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Banten,bawang_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,bawang_putih,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,beras_kualitas_bawah_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,beras_kualitas_bawah_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,beras_kualitas_medium_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,beras_kualitas_medium_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,beras_kualitas_super_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,beras_kualitas_super_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,cabai_merah_besar,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,cabai_merah_keriting,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,cabai_rawit_hijau,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,cabai_rawit_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,daging_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,daging_sapi_kualitas_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,daging_sapi_kualitas_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,gula_pasir_kualitas_premium,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,gula_pasir_lokal,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,minyak_goreng_curah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Banten,telur_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Bengkulu,bawang_merah,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,bawang_putih,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,beras_kualitas_bawah_1,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,beras_kualitas_bawah_2,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,beras_kualitas_medium_1,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,beras_kualitas_medium_2,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,beras_kualitas_super_1,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,beras_kualitas_super_2,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,cabai_merah_besar,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,cabai_merah_keriting,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,cabai_rawit_hijau,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,cabai_rawit_merah,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,daging_ayam,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,daging_sapi_kualitas_1,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,daging_sapi_kualitas_2,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,gula_pasir_kualitas_premium,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,gula_pasir_lokal,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,minyak_goreng_curah,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+Bengkulu,telur_ayam,pasar_tradisional,783,774,9,0,2026-12-22,98.85057471264368
+DI Yogyakarta,bawang_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,bawang_putih,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,beras_kualitas_bawah_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,beras_kualitas_bawah_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,beras_kualitas_medium_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,beras_kualitas_medium_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,beras_kualitas_super_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,beras_kualitas_super_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,cabai_merah_besar,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,cabai_merah_keriting,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,cabai_rawit_hijau,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,cabai_rawit_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,daging_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,daging_sapi_kualitas_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,daging_sapi_kualitas_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,gula_pasir_kualitas_premium,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,gula_pasir_lokal,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,minyak_goreng_curah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DI Yogyakarta,telur_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+DKI Jakarta,bawang_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,bawang_putih,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,beras_kualitas_bawah_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,beras_kualitas_bawah_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,beras_kualitas_medium_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,beras_kualitas_medium_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,beras_kualitas_super_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,beras_kualitas_super_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,cabai_merah_besar,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,cabai_merah_keriting,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,cabai_rawit_hijau,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,cabai_rawit_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,daging_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,daging_sapi_kualitas_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,daging_sapi_kualitas_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,gula_pasir_kualitas_premium,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,gula_pasir_lokal,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,minyak_goreng_curah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+DKI Jakarta,telur_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Gorontalo,bawang_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,bawang_putih,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,beras_kualitas_medium_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,beras_kualitas_super_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,cabai_merah_keriting,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,cabai_rawit_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,daging_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,daging_sapi_kualitas_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,daging_sapi_kualitas_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,gula_pasir_kualitas_premium,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,gula_pasir_lokal,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,minyak_goreng_curah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Gorontalo,telur_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Jambi,bawang_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,bawang_putih,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,beras_kualitas_bawah_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,beras_kualitas_bawah_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,beras_kualitas_medium_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,beras_kualitas_medium_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,beras_kualitas_super_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,beras_kualitas_super_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,cabai_merah_besar,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,cabai_merah_keriting,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,cabai_rawit_hijau,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,cabai_rawit_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,daging_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,daging_sapi_kualitas_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,gula_pasir_kualitas_premium,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,gula_pasir_lokal,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,minyak_goreng_curah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jambi,telur_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,bawang_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,bawang_putih,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,beras_kualitas_bawah_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,beras_kualitas_bawah_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,beras_kualitas_medium_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,beras_kualitas_medium_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,beras_kualitas_super_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,beras_kualitas_super_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,cabai_merah_besar,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,cabai_merah_keriting,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,cabai_rawit_hijau,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,cabai_rawit_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,daging_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,daging_sapi_kualitas_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,daging_sapi_kualitas_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,gula_pasir_kualitas_premium,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,gula_pasir_lokal,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,minyak_goreng_curah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Barat,telur_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Tengah,bawang_merah,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,bawang_putih,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,beras_kualitas_bawah_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,beras_kualitas_bawah_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,beras_kualitas_medium_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,beras_kualitas_medium_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,beras_kualitas_super_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,beras_kualitas_super_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,cabai_merah_besar,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,cabai_merah_keriting,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,cabai_rawit_hijau,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,cabai_rawit_merah,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,daging_ayam,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,daging_sapi_kualitas_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,daging_sapi_kualitas_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,gula_pasir_kualitas_premium,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,gula_pasir_lokal,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,minyak_goreng_curah,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Tengah,telur_ayam,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,bawang_merah,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,bawang_putih,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,beras_kualitas_bawah_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,beras_kualitas_bawah_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Jawa Timur,beras_kualitas_medium_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,beras_kualitas_medium_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,beras_kualitas_super_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,beras_kualitas_super_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,cabai_merah_besar,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,cabai_merah_keriting,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,cabai_rawit_hijau,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,cabai_rawit_merah,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,daging_ayam,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,daging_sapi_kualitas_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,daging_sapi_kualitas_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,gula_pasir_kualitas_premium,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,gula_pasir_lokal,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,minyak_goreng_curah,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Jawa Timur,telur_ayam,pasar_tradisional,783,783,0,0,2026-12-22,100.0
+Kalimantan Barat,bawang_merah,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,bawang_putih,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,beras_kualitas_bawah_1,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,beras_kualitas_bawah_2,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,beras_kualitas_medium_1,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,beras_kualitas_medium_2,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,beras_kualitas_super_1,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,beras_kualitas_super_2,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,cabai_merah_besar,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,cabai_merah_keriting,pasar_tradisional,783,769,14,0,2026-12-22,98.21200510855684
+Kalimantan Barat,cabai_rawit_hijau,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,cabai_rawit_merah,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,daging_ayam,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,daging_sapi_kualitas_1,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,daging_sapi_kualitas_2,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,gula_pasir_kualitas_premium,pasar_tradisional,783,769,14,0,2026-12-22,98.21200510855684
+Kalimantan Barat,gula_pasir_lokal,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,minyak_goreng_curah,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Barat,telur_ayam,pasar_tradisional,783,770,13,0,2026-12-22,98.33971902937421
+Kalimantan Selatan,bawang_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,bawang_putih,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,beras_kualitas_bawah_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,beras_kualitas_bawah_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,beras_kualitas_medium_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,beras_kualitas_medium_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,beras_kualitas_super_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,beras_kualitas_super_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,cabai_merah_besar,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,cabai_merah_keriting,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,cabai_rawit_hijau,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,cabai_rawit_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,daging_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,daging_sapi_kualitas_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,daging_sapi_kualitas_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,gula_pasir_kualitas_premium,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,gula_pasir_lokal,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,minyak_goreng_curah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Selatan,telur_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Tengah,bawang_merah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,bawang_putih,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,beras_kualitas_bawah_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,beras_kualitas_bawah_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,beras_kualitas_medium_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,beras_kualitas_medium_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,beras_kualitas_super_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,beras_kualitas_super_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,cabai_merah_besar,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,cabai_merah_keriting,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,cabai_rawit_hijau,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,cabai_rawit_merah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,daging_ayam,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,daging_sapi_kualitas_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,daging_sapi_kualitas_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,gula_pasir_kualitas_premium,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,gula_pasir_lokal,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,minyak_goreng_curah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Tengah,telur_ayam,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Kalimantan Timur,bawang_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,bawang_putih,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,beras_kualitas_bawah_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,beras_kualitas_bawah_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,beras_kualitas_medium_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,beras_kualitas_medium_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,beras_kualitas_super_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,beras_kualitas_super_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,cabai_merah_besar,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,cabai_merah_keriting,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,cabai_rawit_hijau,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,cabai_rawit_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,daging_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,daging_sapi_kualitas_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,daging_sapi_kualitas_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,gula_pasir_kualitas_premium,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,gula_pasir_lokal,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,minyak_goreng_curah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Timur,telur_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Kalimantan Utara,bawang_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,bawang_putih,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,beras_kualitas_bawah_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,beras_kualitas_bawah_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,beras_kualitas_medium_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,beras_kualitas_medium_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,beras_kualitas_super_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,beras_kualitas_super_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,cabai_merah_besar,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,cabai_merah_keriting,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,cabai_rawit_hijau,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,cabai_rawit_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,daging_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,daging_sapi_kualitas_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,daging_sapi_kualitas_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,gula_pasir_kualitas_premium,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,gula_pasir_lokal,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,minyak_goreng_curah,pasar_tradisional,783,775,8,0,2026-12-22,98.97828863346105
+Kalimantan Utara,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kalimantan Utara,telur_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,bawang_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,bawang_putih,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,beras_kualitas_bawah_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,beras_kualitas_bawah_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,beras_kualitas_medium_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,beras_kualitas_medium_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,beras_kualitas_super_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,beras_kualitas_super_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,cabai_merah_keriting,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,cabai_rawit_hijau,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,cabai_rawit_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,daging_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,daging_sapi_kualitas_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,daging_sapi_kualitas_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,gula_pasir_kualitas_premium,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,gula_pasir_lokal,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Bangka Belitung,telur_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Kepulauan Riau,bawang_merah,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,bawang_putih,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,beras_kualitas_bawah_1,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,beras_kualitas_bawah_2,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,beras_kualitas_medium_1,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,beras_kualitas_medium_2,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,beras_kualitas_super_1,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,beras_kualitas_super_2,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,cabai_merah_keriting,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,cabai_rawit_hijau,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,cabai_rawit_merah,pasar_tradisional,783,237,12,534,2026-12-22,30.268199233716476
+Kepulauan Riau,daging_ayam,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,daging_sapi_kualitas_1,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,daging_sapi_kualitas_2,pasar_tradisional,783,762,21,0,2026-12-22,97.31800766283524
+Kepulauan Riau,gula_pasir_kualitas_premium,pasar_tradisional,783,762,21,0,2026-12-22,97.31800766283524
+Kepulauan Riau,gula_pasir_lokal,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,minyak_goreng_curah,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Kepulauan Riau,telur_ayam,pasar_tradisional,783,764,19,0,2026-12-22,97.57343550446998
+Lampung,bawang_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,bawang_putih,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,beras_kualitas_bawah_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,beras_kualitas_bawah_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,beras_kualitas_medium_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,beras_kualitas_medium_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,beras_kualitas_super_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,beras_kualitas_super_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,cabai_merah_besar,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,cabai_merah_keriting,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,cabai_rawit_hijau,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,cabai_rawit_merah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,daging_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,daging_sapi_kualitas_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,daging_sapi_kualitas_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,gula_pasir_kualitas_premium,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,gula_pasir_lokal,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,minyak_goreng_curah,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Lampung,telur_ayam,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Maluku,bawang_merah,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,bawang_putih,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,beras_kualitas_bawah_1,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,beras_kualitas_bawah_2,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,beras_kualitas_medium_1,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,beras_kualitas_medium_2,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,beras_kualitas_super_1,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,beras_kualitas_super_2,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,cabai_merah_besar,pasar_tradisional,783,539,22,222,2026-07-22,68.83780332056195
+Maluku,cabai_merah_keriting,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,cabai_rawit_hijau,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,cabai_rawit_merah,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,daging_ayam,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,daging_sapi_kualitas_1,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,daging_sapi_kualitas_2,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,gula_pasir_kualitas_premium,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,gula_pasir_lokal,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku,telur_ayam,pasar_tradisional,783,772,11,0,2026-12-22,98.59514687100895
+Maluku Utara,bawang_merah,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,bawang_putih,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,beras_kualitas_bawah_1,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,beras_kualitas_bawah_2,pasar_tradisional,783,763,20,0,2026-12-22,97.44572158365263
+Maluku Utara,beras_kualitas_medium_1,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,beras_kualitas_medium_2,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,beras_kualitas_super_1,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,beras_kualitas_super_2,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,cabai_merah_besar,pasar_tradisional,783,766,17,0,2026-12-22,97.82886334610473
+Maluku Utara,cabai_merah_keriting,pasar_tradisional,783,765,18,0,2026-12-22,97.70114942528735
+Maluku Utara,cabai_rawit_hijau,pasar_tradisional,783,766,17,0,2026-12-22,97.82886334610473
+Maluku Utara,cabai_rawit_merah,pasar_tradisional,783,765,18,0,2026-12-22,97.70114942528735
+Maluku Utara,daging_ayam,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,daging_sapi_kualitas_1,pasar_tradisional,783,766,17,0,2026-12-22,97.82886334610473
+Maluku Utara,gula_pasir_kualitas_premium,pasar_tradisional,783,50,0,733,2026-12-22,6.385696040868455
+Maluku Utara,gula_pasir_lokal,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,minyak_goreng_curah,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Maluku Utara,telur_ayam,pasar_tradisional,783,767,16,0,2026-12-22,97.9565772669221
+Nusa Tenggara Barat,bawang_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,bawang_putih,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,beras_kualitas_bawah_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,beras_kualitas_bawah_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,beras_kualitas_medium_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,beras_kualitas_medium_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,beras_kualitas_super_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,beras_kualitas_super_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,cabai_merah_besar,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,cabai_merah_keriting,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,cabai_rawit_hijau,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,cabai_rawit_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,daging_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,daging_sapi_kualitas_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,daging_sapi_kualitas_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,gula_pasir_kualitas_premium,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,gula_pasir_lokal,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,minyak_goreng_curah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Barat,telur_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Nusa Tenggara Timur,bawang_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,bawang_putih,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,beras_kualitas_bawah_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,beras_kualitas_bawah_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,beras_kualitas_medium_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,beras_kualitas_medium_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,beras_kualitas_super_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,beras_kualitas_super_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,cabai_merah_besar,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,cabai_merah_keriting,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,cabai_rawit_hijau,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,cabai_rawit_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,daging_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,daging_sapi_kualitas_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,daging_sapi_kualitas_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,gula_pasir_kualitas_premium,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,gula_pasir_lokal,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,minyak_goreng_curah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Nusa Tenggara Timur,telur_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Papua,bawang_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,bawang_putih,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,beras_kualitas_bawah_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,beras_kualitas_bawah_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,beras_kualitas_medium_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,beras_kualitas_medium_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,beras_kualitas_super_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,beras_kualitas_super_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,cabai_merah_besar,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,cabai_merah_keriting,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,cabai_rawit_hijau,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,cabai_rawit_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,daging_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,daging_sapi_kualitas_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,daging_sapi_kualitas_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,gula_pasir_kualitas_premium,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,gula_pasir_lokal,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,minyak_goreng_curah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua,telur_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Papua Barat,bawang_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,bawang_putih,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,beras_kualitas_bawah_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,beras_kualitas_bawah_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,beras_kualitas_medium_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,beras_kualitas_medium_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,beras_kualitas_super_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,beras_kualitas_super_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,cabai_merah_besar,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Papua Barat,cabai_merah_keriting,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,cabai_rawit_hijau,pasar_tradisional,783,7,18,758,2026-08-05,0.8939974457215836
+Papua Barat,cabai_rawit_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,daging_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,daging_sapi_kualitas_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,daging_sapi_kualitas_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,gula_pasir_kualitas_premium,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,gula_pasir_lokal,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Papua Barat,telur_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Riau,bawang_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,bawang_putih,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,beras_kualitas_bawah_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,beras_kualitas_bawah_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,beras_kualitas_medium_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,beras_kualitas_medium_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,beras_kualitas_super_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,beras_kualitas_super_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,cabai_merah_besar,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,cabai_merah_keriting,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,cabai_rawit_hijau,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,cabai_rawit_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,daging_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,daging_sapi_kualitas_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,daging_sapi_kualitas_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,gula_pasir_kualitas_premium,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,gula_pasir_lokal,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,minyak_goreng_curah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Riau,telur_ayam,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Sulawesi Barat,bawang_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,bawang_putih,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,beras_kualitas_bawah_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,beras_kualitas_bawah_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,beras_kualitas_medium_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,beras_kualitas_medium_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,beras_kualitas_super_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,beras_kualitas_super_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,cabai_merah_besar,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,cabai_merah_keriting,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,cabai_rawit_hijau,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,cabai_rawit_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,daging_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,daging_sapi_kualitas_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,daging_sapi_kualitas_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,gula_pasir_kualitas_premium,pasar_tradisional,783,779,4,0,2026-12-22,99.48914431673053
+Sulawesi Barat,gula_pasir_lokal,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,minyak_goreng_curah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Barat,telur_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,bawang_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,bawang_putih,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,beras_kualitas_bawah_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,beras_kualitas_bawah_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,beras_kualitas_medium_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,beras_kualitas_medium_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,beras_kualitas_super_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,beras_kualitas_super_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,cabai_merah_besar,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,cabai_merah_keriting,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,cabai_rawit_hijau,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,cabai_rawit_merah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,daging_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,daging_sapi_kualitas_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,daging_sapi_kualitas_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,gula_pasir_kualitas_premium,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,gula_pasir_lokal,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,minyak_goreng_curah,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Selatan,telur_ayam,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sulawesi Tengah,bawang_merah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,bawang_putih,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,beras_kualitas_bawah_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,beras_kualitas_bawah_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,beras_kualitas_medium_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,beras_kualitas_medium_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,beras_kualitas_super_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,beras_kualitas_super_2,pasar_tradisional,783,775,8,0,2026-12-22,98.97828863346105
+Sulawesi Tengah,cabai_merah_besar,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,cabai_merah_keriting,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,cabai_rawit_hijau,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,cabai_rawit_merah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,daging_ayam,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,daging_sapi_kualitas_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,daging_sapi_kualitas_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,gula_pasir_kualitas_premium,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,gula_pasir_lokal,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,minyak_goreng_curah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tengah,telur_ayam,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sulawesi Tenggara,bawang_merah,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,bawang_putih,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,beras_kualitas_bawah_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,beras_kualitas_bawah_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,beras_kualitas_medium_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,beras_kualitas_medium_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,beras_kualitas_super_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,beras_kualitas_super_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,cabai_merah_besar,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,cabai_merah_keriting,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,cabai_rawit_hijau,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,cabai_rawit_merah,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,daging_ayam,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,daging_sapi_kualitas_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,daging_sapi_kualitas_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,gula_pasir_kualitas_premium,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,gula_pasir_lokal,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,minyak_goreng_curah,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Tenggara,telur_ayam,pasar_tradisional,783,782,1,0,2026-12-22,99.87228607918263
+Sulawesi Utara,bawang_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,bawang_putih,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,beras_kualitas_bawah_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,beras_kualitas_bawah_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,beras_kualitas_medium_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,beras_kualitas_medium_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,beras_kualitas_super_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,beras_kualitas_super_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,cabai_merah_keriting,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,cabai_rawit_hijau,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,cabai_rawit_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,daging_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,daging_sapi_kualitas_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,daging_sapi_kualitas_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,gula_pasir_kualitas_premium,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Sulawesi Utara,gula_pasir_lokal,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,minyak_goreng_curah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sulawesi Utara,telur_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Barat,bawang_merah,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,bawang_putih,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,beras_kualitas_bawah_1,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,beras_kualitas_bawah_2,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,beras_kualitas_medium_1,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,beras_kualitas_medium_2,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,beras_kualitas_super_1,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,beras_kualitas_super_2,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,cabai_merah_keriting,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,cabai_rawit_hijau,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,daging_ayam,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,daging_sapi_kualitas_1,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,daging_sapi_kualitas_2,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,gula_pasir_kualitas_premium,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,gula_pasir_lokal,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,minyak_goreng_curah,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Barat,telur_ayam,pasar_tradisional,783,769,11,3,2026-12-22,98.21200510855684
+Sumatera Selatan,bawang_merah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,bawang_putih,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,beras_kualitas_bawah_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,beras_kualitas_bawah_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,beras_kualitas_medium_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,beras_kualitas_medium_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,beras_kualitas_super_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,beras_kualitas_super_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,cabai_merah_besar,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,cabai_merah_keriting,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,cabai_rawit_hijau,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,cabai_rawit_merah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,daging_ayam,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,daging_sapi_kualitas_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,daging_sapi_kualitas_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,gula_pasir_kualitas_premium,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,gula_pasir_lokal,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,minyak_goreng_curah,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Selatan,telur_ayam,pasar_tradisional,783,776,7,0,2026-12-22,99.10600255427842
+Sumatera Utara,bawang_merah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,bawang_putih,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,beras_kualitas_bawah_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,beras_kualitas_bawah_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,beras_kualitas_medium_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,beras_kualitas_medium_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,beras_kualitas_super_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,beras_kualitas_super_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,cabai_merah_keriting,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,cabai_rawit_hijau,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,cabai_rawit_merah,pasar_tradisional,783,777,6,0,2026-12-22,99.23371647509579
+Sumatera Utara,daging_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,daging_sapi_kualitas_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,daging_sapi_kualitas_2,pasar_tradisional,783,780,3,0,2026-12-22,99.61685823754789
+Sumatera Utara,gula_pasir_kualitas_premium,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,gula_pasir_lokal,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,minyak_goreng_curah,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,minyak_goreng_kemasan_bermerk_1,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,minyak_goreng_kemasan_bermerk_2,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526
+Sumatera Utara,telur_ayam,pasar_tradisional,783,781,2,0,2026-12-22,99.74457215836526

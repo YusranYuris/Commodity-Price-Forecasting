@@ -1,0 +1,140 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+*.pem
+*.key
+credentials.json
+service-account*.json
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+build/
+dist/
+pip-wheel-metadata/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.ipython/
+profile_default/
+
+# Python testing and code quality
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Datasets
+/data/raw/
+/data/processed/
+/data/features/
+/data/modelling/
+/data/modeling/
+
+# Model artifacts
+/models/**/*.pt
+/models/**/*.pth
+/models/**/*.pkl
+/models/**/*.pickle
+/models/**/*.joblib
+/models/**/*.onnx
+/models/**/*.safetensors
+/models/**/*.bin
+/models/**/*.ckpt
+
+# Large experiment reports
+/reports/**/*.csv.gz
+/reports/**/*.parquet
+/reports/**/*predictions*.csv
+
+# DVC
+/.dvc/cache/
+/.dvc/tmp/
+/.dvc/config.local
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+.mlflow/
+
+# Optuna
+optuna.db
+optuna_study.db
+
+# Node.js
+node_modules/
+.npm/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.turbo/
+.swc/
+
+# Frontend testing
+coverage/
+playwright-report/
+test-results/
+storybook-static/
+
+# Vercel
+.vercel/
+
+# Supabase
+supabase/.temp/
+supabase/.branches/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.pid
+logs/
+.cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,29 @@
+{
+    "champion": {
+        "name": "Naive Forecast",
+        "strategy": "persistence",
+        "serving_mode": "active"
+    },
+    "challenger": {
+        "name": "BiLSTM",
+        "model_path": "models/bilstm.pt",
+        "preprocessor_path": "models/dl_preprocessor.joblib",
+        "serving_mode": "shadow"
+    },
+    "forecast_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "horizon_unit": "reporting_period",
+    "selection_metric": "MAE",
+    "evaluation_period": [
+        "2026-07-01",
+        "2026-12-22"
+    ],
+    "promotion_policy": "Evaluate both candidates on newly observed data. Do not promote a challenger based on the reused historical test set."
+}
