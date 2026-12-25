@@ -1,6 +1,6 @@
 stages:
   prepare_data:
-    cmd: python -m commodity_forecasting.pipelines.prepare_data --raw-dir data/raw --output-dir data/processed
+    cmd: python -m commodity_forecasting.pipelines.prepare_data --raw-dir data/raw --output-dir data/processed --dynamic-end
     deps:
       - data/raw
       - ml/pyproject.toml

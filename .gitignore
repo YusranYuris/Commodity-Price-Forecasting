@@ -138,3 +138,6 @@ logs/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+/data/incoming/
+/data/source_snapshots/
