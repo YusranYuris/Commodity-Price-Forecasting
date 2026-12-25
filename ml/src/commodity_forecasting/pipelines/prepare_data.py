@@ -1,3 +1,4 @@
+# Prepare provincial prices for modeling and export the national price series separately.
 import argparse
 import logging
 
@@ -20,6 +21,7 @@ from commodity_forecasting.data.preparation import (
 logger = logging.getLogger(__name__)
 
 
+# Compare CSV outputs in chunks to limit memory use during reference checks.
 def compare_csv(
     actual_path: Path,
     reference_path: Path
@@ -58,6 +60,7 @@ def compare_csv(
     )
 
 
+# Validate and clean the provincial series, then write both price datasets.
 def run_pipeline(
     raw_dir: Path,
     output_dir: Path,
@@ -92,6 +95,7 @@ def run_pipeline(
         exist_ok=True
     )
 
+    # Export cleaned provincial histories alongside the original national aggregates.
     cleaned_path = output_dir / "cleaned_prices.csv.gz"
     national_path = output_dir / "national_prices.csv.gz"
 

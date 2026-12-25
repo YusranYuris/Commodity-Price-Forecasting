@@ -1,3 +1,4 @@
+# Shared series keys, feature definitions, and date ranges for the forecasting pipelines.
 MARKET_TYPE = "pasar_tradisional"
 
 HISTORICAL_START_DATE = "2023-12-22"
@@ -120,6 +121,7 @@ SPLIT_COLUMNS = [
 
 MIN_OBSERVED_COUNT_20 = 16
 
+# Use fixed date ranges so training and evaluation use the same historical cutoffs.
 SPLIT_PERIODS = {
     "train": ["2023-12-22", "2025-12-31"],
     "validation": ["2026-01-01", "2026-06-30"],

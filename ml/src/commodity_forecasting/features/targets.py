@@ -1,3 +1,4 @@
+# Build observed-price targets and assign chronological splits for each forecast horizon.
 import numpy as np
 import pandas as pd
 
@@ -8,6 +9,7 @@ from commodity_forecasting.config import (
 )
 
 
+# Use the actual price at each future horizon as the target.
 def build_targets(data: pd.DataFrame) -> pd.DataFrame:
     df = data.copy()
 
@@ -25,6 +27,7 @@ def build_targets(data: pd.DataFrame) -> pd.DataFrame:
         df[date_column] = grouped["date"].shift(-horizon)
         df[price_column] = grouped["price"].shift(-horizon)
 
+        # Check that each row shift spans the requested number of reporting periods.
         target_period = grouped["reporting_period"].shift(
             -horizon
         )
@@ -43,6 +46,7 @@ def build_targets(data: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+# Assign eligible origin and target pairs to a split for each horizon.
 def assign_temporal_splits(
     data: pd.DataFrame,
 ) -> pd.DataFrame:
@@ -65,6 +69,7 @@ def assign_temporal_splits(
             start = pd.Timestamp(start)
             end = pd.Timestamp(end)
 
+            # Keep both dates in the same split to prevent labels from crossing a cutoff.
             condition = (
                 available
                 & df["date"].between(start, end)
@@ -85,6 +90,7 @@ def assign_temporal_splits(
     return df
 
 
+# Check that each assigned sample has usable features and a later observed target.
 def validate_temporal_splits(
     data: pd.DataFrame,
 ) -> None:

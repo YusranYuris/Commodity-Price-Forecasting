@@ -1,3 +1,4 @@
+# Initialize forecast aliases in MLflow and register new candidates for later review.
 import argparse
 import hashlib
 import json
@@ -65,6 +66,7 @@ def load_dataset(path: Path) -> pd.DataFrame:
     )
 
 
+# Record the source revision and dataset fingerprint used for registration.
 def log_lineage(
     input_path: Path,
     include_dvc_metadata: bool = False,
@@ -123,6 +125,7 @@ def model_requirements() -> list[str]:
     ]
 
 
+# Block bootstrap if it could overwrite either serving alias.
 def ensure_bootstrap_allowed(client) -> None:
     try:
         registered = client.get_registered_model(
@@ -144,6 +147,7 @@ def ensure_bootstrap_allowed(client) -> None:
         )
 
 
+# Convert local forecasts to the registry model's schema for inference checks.
 def create_expected_output(
     predictions: pd.DataFrame,
     prefix: str,
@@ -169,6 +173,7 @@ def create_expected_output(
     ).reset_index(drop=True)
 
 
+# Log held-out scores for one model, both overall and by horizon.
 def log_historical_metrics(
     model_name: str,
     horizon_metrics: pd.DataFrame,
@@ -208,6 +213,7 @@ def log_historical_metrics(
     )
 
 
+# Package an MLflow model and register it after its predictions match the reference.
 def log_and_register(
     client,
     python_model,
@@ -217,6 +223,7 @@ def log_and_register(
     expected: pd.DataFrame,
     artifacts: dict | None = None,
 ):
+    # Use complete windows and the baseline's shared output schema to infer the signature.
     sample = model_input.iloc[
         :SEQUENCE_LENGTH * 2
     ].copy()
@@ -303,6 +310,7 @@ def log_and_register(
     return registered
 
 
+# Initialize the persistence champion and BiLSTM challenger after inference checks.
 def bootstrap_registry(
     input_path: Path,
     policy_path: Path,
@@ -317,6 +325,7 @@ def bootstrap_registry(
         f"name = '{REGISTRY_MODEL_NAME}'"
     )
 
+    # Reproduce the historical scores and latest forecasts for the bootstrap versions.
     dataset_hash = file_sha256(input_path)
 
     data = load_dataset(input_path)
@@ -417,6 +426,7 @@ def bootstrap_registry(
             tags = source_run.data.tags
             parameters = source_run.data.params
 
+            # Reuse a version only when its run matches the role, algorithm, and dataset.
             matches = (
                 tags.get("role_at_registration") == role
                 and parameters.get("algorithm") == algorithm
@@ -481,6 +491,7 @@ def bootstrap_registry(
             versions[role] = recovered_version
             continue
 
+        # If versions already exist, require a matching champion before proceeding.
         if existing_versions and role == "champion":
             raise RuntimeError(
                 "Existing model versions found, but no "
@@ -543,12 +554,14 @@ def bootstrap_registry(
     print("Remote model inference validation: PASSED")
     print("=" * 50)
 
+# Register the candidate without changing the champion or challenger aliases.
 def register_candidate(
     candidate_dir: Path,
     input_path: Path | None = None,
 ) -> None:
     client = configure_tracking()
 
+    # Require both aliases to exist before adding a candidate.
     for alias in ["champion", "challenger"]:
         client.get_model_version_by_alias(
             REGISTRY_MODEL_NAME,
@@ -645,6 +658,7 @@ def register_candidate(
                 float(mae),
             )
 
+        # Log per-epoch metrics so the candidate's training history is available in MLflow.
         history = pd.read_csv(history_path)
 
         for _, row in history.iterrows():

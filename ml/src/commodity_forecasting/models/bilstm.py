@@ -1,3 +1,4 @@
+# Define the BiLSTM and the input transformations shared by training and inference.
 import numpy as np
 import pandas as pd
 import torch
@@ -8,6 +9,7 @@ from torch.utils.data import Dataset
 from commodity_forecasting.config import GROUP_KEYS
 
 
+# Combine a historical feature window with series embeddings to predict price changes.
 class BiLSTMForecaster(nn.Module):
     def __init__(
         self,
@@ -64,6 +66,7 @@ class BiLSTMForecaster(nn.Module):
         return self.head(combined)
 
 
+# Apply the saved scaler and category mappings in the model's feature order.
 def transform_inputs(
     data: pd.DataFrame,
     preprocessor: dict,
@@ -85,6 +88,7 @@ def transform_inputs(
     # Missing value indicators
     missing = ~np.isfinite(scaled)
 
+    # Fill missing scaled values with zero and keep a separate flag for them.
     scaled[missing] = 0.0
 
     x_num = np.concatenate(
@@ -95,6 +99,7 @@ def transform_inputs(
     # Categorical encoding
     category_maps = preprocessor["category_maps"]
 
+    # Reserve index zero for missing or unseen categories.
     x_cat = np.column_stack([
         data[column]
         .map(category_maps[column])
@@ -106,6 +111,7 @@ def transform_inputs(
     return x_num, x_cat
 
 
+# Find complete, consecutive windows in rows sorted by series and date.
 def valid_sequence_mask(
     data: pd.DataFrame,
     sequence_length: int,
@@ -128,6 +134,7 @@ def valid_sequence_mask(
     )
 
 
+# Return a numerical history window and the categories at its forecast origin.
 class ForecastSequenceDataset(Dataset):
     def __init__(
         self,

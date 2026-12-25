@@ -1,3 +1,4 @@
+# Shared MLflow setup for the PostgreSQL backend, S3 artifact storage, and experiments.
 import os
 
 import mlflow
@@ -6,7 +7,9 @@ from dotenv import load_dotenv
 from mlflow import MlflowClient
 
 
+# Load and validate the settings shared by tracking and the model registry.
 def configure_tracking() -> MlflowClient:
+    # Let caller-supplied environment variables take precedence over .env values.
     load_dotenv(".env", override=False)
 
     required_variables = [
@@ -46,6 +49,7 @@ def configure_tracking() -> MlflowClient:
     return MlflowClient()
 
 
+# Reuse a matching active experiment or create one when the name is unused.
 def get_or_create_experiment(
     client: MlflowClient,
     experiment_name: str | None = None,

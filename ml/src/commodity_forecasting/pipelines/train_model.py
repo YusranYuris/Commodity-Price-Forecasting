@@ -1,3 +1,4 @@
+# Train the BiLSTM and save its checkpoint, preprocessor, and run metadata.
 import argparse
 import json
 import logging
@@ -41,12 +42,14 @@ def resolve_device(device_name: str) -> torch.device:
     return torch.device(device_name)
 
 
+# Train a candidate from the prepared dataset and verify the saved checkpoint can load.
 def run_pipeline(
     input_path: Path,
     output_dir: Path,
     config: TrainingConfig,
     device_name: str = "auto",
 ) -> None:
+    # Require an empty output directory to avoid overwriting or mixing training runs.
     if output_dir.exists() and any(output_dir.iterdir()):
         raise FileExistsError(
             f"Output directory is not empty: {output_dir}"

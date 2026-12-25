@@ -1,3 +1,4 @@
+# Verify the configured MLflow services or launch the local tracking UI.
 import argparse
 import json
 import os
@@ -14,6 +15,7 @@ from commodity_forecasting.tracking import (
 )
 
 
+# Round-trip a test run and artifact, then check registry access.
 def smoke_test() -> None:
     client = configure_tracking()
 
@@ -102,6 +104,7 @@ def smoke_test() -> None:
     print("=" * 50)
 
 
+# Start the local MLflow UI with the same stores used by the pipelines.
 def launch_ui() -> None:
     configure_tracking()
 
@@ -115,6 +118,7 @@ def launch_ui() -> None:
         os.environ["MLFLOW_TRACKING_URI"]
     )
 
+    # Bind the UI locally and let clients access artifact storage directly.
     command = [
         "mlflow",
         "server",

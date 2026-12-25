@@ -1,3 +1,4 @@
+# Fit the BiLSTM challenger and select its checkpoint using validation error.
 import logging
 import random
 from dataclasses import dataclass
@@ -27,6 +28,7 @@ from commodity_forecasting.models.bilstm import (
 logger = logging.getLogger(__name__)
 
 
+# Collect model settings, optimization parameters, and the seed for a training run.
 @dataclass
 class TrainingConfig:
     sequence_length: int = 20
@@ -51,6 +53,7 @@ def set_seed(seed: int) -> None:
         torch.cuda.manual_seed_all(seed)
 
 
+# Fit the scaler and category mappings on training dates to prevent leakage.
 def fit_preprocessor(
     data: pd.DataFrame,
     train_period: list[str],
@@ -102,6 +105,7 @@ def fit_preprocessor(
     }
 
 
+# Check that split labels use eligible windows and valid targets for each horizon.
 def build_split_mask(
     data: pd.DataFrame,
     split_name: str,
@@ -110,6 +114,7 @@ def build_split_mask(
 ) -> np.ndarray:
     start, end = map(pd.Timestamp, period)
 
+    # Allow earlier history in the window while keeping origins and targets in the split.
     sequence_valid = valid_sequence_mask(
         data,
         sequence_length,
@@ -158,6 +163,7 @@ def build_split_mask(
     return np.column_stack(masks)
 
 
+# Compute validation MAE in price units for each horizon using eligible targets.
 def validate_epoch(
     model: BiLSTMForecaster,
     loader: DataLoader,
@@ -216,6 +222,7 @@ def validate_epoch(
     return absolute_errors / sample_counts
 
 
+# Train on observed price changes and return the best checkpoint with its preprocessing.
 def train_bilstm(
     data: pd.DataFrame,
     split_periods: dict,
@@ -263,11 +270,13 @@ def train_bilstm(
         dtype=np.float32
     ).astype(np.float64)
 
+    # Scale price changes from the origin to keep regression targets in a smaller range.
     target_delta = (
         (actual_prices - anchor_prices[:, None])
         / config.delta_scale
     ).astype(np.float32)
 
+    # Use finite placeholders for missing changes and exclude them with the target masks.
     target_delta[
         ~np.isfinite(target_delta)
     ] = 0.0
@@ -312,6 +321,7 @@ def train_bilstm(
         config.sequence_length,
     )
 
+    # Seed batch shuffling so runs with the same seed use the same sample order.
     train_loader = DataLoader(
         train_dataset,
         batch_size=config.batch_size,
@@ -363,6 +373,7 @@ def train_bilstm(
     patience_counter = 0
     history = []
 
+    # Train on the available targets and use validation MAE to select the best epoch.
     for epoch in range(1, config.epochs + 1):
         model.train()
 
@@ -462,6 +473,7 @@ def train_bilstm(
             best_epoch = epoch
             best_horizon_mae = horizon_mae.copy()
 
+            # Copy the best weights so later training cannot change the saved checkpoint.
             best_state = {
                 key: value.detach().cpu().clone()
                 for key, value in model.state_dict().items()

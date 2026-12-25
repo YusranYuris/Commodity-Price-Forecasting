@@ -1,3 +1,4 @@
+# Turn cleaned price histories into the modeling dataset and its companion configuration.
 import argparse
 import json
 import logging
@@ -36,6 +37,7 @@ from commodity_forecasting.pipelines.prepare_data import (
 logger = logging.getLogger(__name__)
 
 
+# Build and save features, targets, and split labels, with optional reference checks.
 def run_pipeline(
     input_path: Path,
     output_dir: Path,
@@ -100,6 +102,7 @@ def run_pipeline(
 
     dataset = dataset[final_columns]
 
+    # Keep every observation for inference, including rows without supervised labels.
     if len(dataset) != len(cleaned_data):
         raise ValueError(
             "Observation count changed during processing"
@@ -115,6 +118,7 @@ def run_pipeline(
         compression="gzip",
     )
 
+    # Save the feature order and split dates so training can interpret the dataset.
     config = {
         "group_keys": GROUP_KEYS,
         "horizons": HORIZONS,

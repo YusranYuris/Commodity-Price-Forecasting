@@ -1,3 +1,4 @@
+# Build forecast features from cleaned price histories and check for temporal leakage.
 import pandas as pd
 
 from commodity_forecasting.config import (
@@ -9,6 +10,7 @@ from commodity_forecasting.config import (
 )
 
 
+# Compute calendar and price-history features using only data through each forecast origin.
 def build_features(data: pd.DataFrame) -> pd.DataFrame:
     df = data.copy()
 
@@ -30,6 +32,7 @@ def build_features(data: pd.DataFrame) -> pd.DataFrame:
         df["price_is_imputed"].astype(int)
     )
 
+    # Count only actual prices toward the minimum history coverage.
     df["_is_observed"] = df["price"].notna().astype(int)
 
     grouped = df.groupby(GROUP_KEYS, sort=False)
@@ -106,6 +109,7 @@ def build_features(data: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+# Rebuild features on truncated history to check that later rows have no effect.
 def validate_feature_causality(
     cleaned_data: pd.DataFrame,
     full_features: pd.DataFrame,

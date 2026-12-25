@@ -1,3 +1,4 @@
+# Expose both forecasters as MLflow models with a shared input and output schema.
 import joblib
 import mlflow
 import numpy as np
@@ -36,6 +37,7 @@ OUTPUT_COLUMNS = [
 ]
 
 
+# Collect a complete input window for each eligible series on the requested date.
 def prepare_model_input(
     data: pd.DataFrame,
     origin_date,
@@ -71,6 +73,7 @@ def prepare_model_input(
         indices.ravel()
     ][INPUT_COLUMNS].copy()
 
+    # Normalize the input dtypes to match the MLflow model signature.
     windows["reporting_period"] = (
         windows["reporting_period"].astype("int64")
     )
@@ -82,6 +85,7 @@ def prepare_model_input(
     return windows.reset_index(drop=True)
 
 
+# Validate one fixed-length window per series and locate its forecast origin.
 def validate_model_input(
     model_input: pd.DataFrame,
 ) -> tuple[pd.DataFrame, np.ndarray]:
@@ -104,6 +108,7 @@ def validate_model_input(
     if df[GROUP_KEYS].isna().any().any():
         raise ValueError("Missing series identifiers")
 
+    # Check period continuity so fixed-length slices represent consecutive history.
     grouped = df.groupby(GROUP_KEYS, sort=False)
 
     if not grouped.size().eq(SEQUENCE_LENGTH).all():
@@ -118,6 +123,7 @@ def validate_model_input(
     if not differences.eq(1).all():
         raise ValueError("Non-consecutive reporting periods")
 
+    # Use the last row of each window as the price anchor.
     end_positions = grouped.tail(1).index.to_numpy()
 
     anchors = df.iloc[
@@ -130,6 +136,7 @@ def validate_model_input(
     return df, end_positions
 
 
+# Validate the prediction matrix and attach the origin keys to each forecast row.
 def format_predictions(
     data: pd.DataFrame,
     end_positions: np.ndarray,
@@ -156,6 +163,7 @@ def format_predictions(
     return result
 
 
+# Serve the persistence baseline by repeating the origin price across all horizons.
 class NaiveForecastModel(mlflow.pyfunc.PythonModel):
     def predict(self, context, model_input, params=None):
         df, positions = validate_model_input(
@@ -179,7 +187,9 @@ class NaiveForecastModel(mlflow.pyfunc.PythonModel):
         )
 
 
+# Serve BiLSTM forecasts using the checkpoint and preprocessing artifacts bundled in MLflow.
 class BiLSTMRegistryModel(mlflow.pyfunc.PythonModel):
+    # Check artifact compatibility before restoring the model weights.
     def load_context(self, context):
         self.preprocessor = joblib.load(
             context.artifacts["preprocessor"]
@@ -222,6 +232,7 @@ class BiLSTMRegistryModel(mlflow.pyfunc.PythonModel):
 
         self.model.eval()
 
+    # Predict price changes from validated windows and convert them back to price levels.
     def predict(self, context, model_input, params=None):
         df, positions = validate_model_input(
             model_input

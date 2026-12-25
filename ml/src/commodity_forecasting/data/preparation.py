@@ -1,3 +1,4 @@
+# Read, validate, and clean the historical commodity price workbooks.
 from pathlib import Path
 from datetime import datetime, date
 
@@ -15,6 +16,7 @@ from commodity_forecasting.config import (
 )
 
 
+# Convert one commodity workbook into a row per province and reporting date.
 def transform_file(path: Path) -> pd.DataFrame:
 
     raw = pd.read_excel(
@@ -38,6 +40,7 @@ def transform_file(path: Path) -> pd.DataFrame:
         wide["province"].astype(str).str.strip()
     )
 
+    # Normalize both Excel dates and text headers before reshaping the sheet.
     dates = [
         pd.Timestamp(col)
         if isinstance(col, (datetime, date))
@@ -61,6 +64,7 @@ def transform_file(path: Path) -> pd.DataFrame:
 
     long["date"] = pd.to_datetime(long["date"])
 
+    # Treat blanks and dashes as missing and reject malformed price values.
     prices = (
         long["price"]
         .astype("string")
@@ -111,6 +115,7 @@ def transform_file(path: Path) -> pd.DataFrame:
     ]
 
 
+# Check the workbook inventory and combine the provincial and national price records.
 def load_raw_directory(
     raw_dir: Path
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -138,6 +143,7 @@ def load_raw_directory(
         ignore_index=True
     )
 
+    # Keep the all-province aggregate separate from the provincial series.
     national_mask = (
         combined["province"]
         .str.casefold()
@@ -155,6 +161,7 @@ def load_raw_directory(
     return provincial, national
 
 
+# Check the price schema, date boundaries, and coverage across all series.
 def validate_prices(
     data: pd.DataFrame,
     start_date=None,
@@ -203,6 +210,7 @@ def validate_prices(
     if set(data["commodity"]) != set(COMMODITY_CATEGORIES):
         raise ValueError("Incomplete commodity coverage.")
 
+    # Require a row for every reporting date in each series, even if the price is missing.
     complete_periods = (
         data.groupby(GROUP_KEYS)["date"]
         .nunique()
@@ -214,6 +222,7 @@ def validate_prices(
         raise ValueError("Incomplete reporting periods.")
 
 
+# Preserve reported prices and fill only short gaps in the history used for features.
 def clean_prices(data: pd.DataFrame) -> pd.DataFrame:
 
     df = (
@@ -224,6 +233,7 @@ def clean_prices(data: pd.DataFrame) -> pd.DataFrame:
 
     original_prices = df["price"].copy()
 
+    # Carry prices forward within each series so fills use only earlier observations.
     df["price_history"] = (
         df.groupby(GROUP_KEYS, sort=False)["price"]
         .ffill(limit=MAX_FFILL_PERIODS)
@@ -246,6 +256,7 @@ def clean_prices(data: pd.DataFrame) -> pd.DataFrame:
         default="unavailable"
     )
 
+    # Measure the age of a price in reporting periods so calendar gaps do not inflate it.
     date_to_period = {
         d: i
         for i, d in enumerate(
@@ -271,6 +282,7 @@ def clean_prices(data: pd.DataFrame) -> pd.DataFrame:
         - df["last_observed_date"].map(date_to_period)
     ).astype("Int64")
 
+    # Flag abrupt changes only between actual prices in consecutive reporting periods.
     grouped = df.groupby(GROUP_KEYS, sort=False)
 
     previous_price = grouped["price"].shift(1)

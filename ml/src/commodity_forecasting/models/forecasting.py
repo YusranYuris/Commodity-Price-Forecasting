@@ -1,3 +1,4 @@
+# Load the forecast policy and produce persistence and BiLSTM forecasts side by side.
 import json
 import logging
 from pathlib import Path
@@ -27,6 +28,7 @@ from commodity_forecasting.models.bilstm import (
 logger = logging.getLogger(__name__)
 
 
+# Load the challenger checkpoint and preprocessor under the configured serving policy.
 def load_forecasters(
     policy_path: Path,
     device: torch.device,
@@ -37,6 +39,7 @@ def load_forecasters(
     ) as file:
         policy = json.load(file)
 
+    # Require persistence to serve actively and keep the BiLSTM in shadow mode.
     if policy["champion"]["strategy"] != "persistence":
         raise ValueError("Unsupported champion strategy")
 
@@ -67,6 +70,7 @@ def load_forecasters(
         weights_only=True,
     )
 
+    # Check that feature order, horizons, and window settings match the saved artifacts.
     if list(preprocessor["numerical_features"]) != NUMERICAL_FEATURES:
         raise ValueError("Numerical feature mismatch")
 
@@ -99,6 +103,7 @@ def load_forecasters(
     return model, preprocessor, policy
 
 
+# Forecast every eligible origin for both models without using future target values.
 def predict(
     data: pd.DataFrame,
     policy_path: Path,
@@ -130,6 +135,7 @@ def predict(
         & df["price_t"].notna()
     )
 
+    # Filter forecast origins by date while retaining earlier rows for their input windows.
     if start_date is not None:
         eligible &= df["date"] >= pd.Timestamp(start_date)
 
@@ -161,6 +167,7 @@ def predict(
         num_workers=0,
     )
 
+    # Run the challenger in batches while preserving the order of forecast origins.
     delta_batches = []
 
     with torch.inference_mode():
@@ -223,6 +230,7 @@ def predict(
     return predictions.reset_index(drop=True)
 
 
+# Reshape predictions to one row per series, origin, and reporting horizon.
 def format_forecasts(
     predictions: pd.DataFrame,
 ) -> pd.DataFrame:

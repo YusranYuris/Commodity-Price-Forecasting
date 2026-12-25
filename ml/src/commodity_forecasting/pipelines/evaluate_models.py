@@ -1,3 +1,4 @@
+# Compare the champion and challenger on held-out data and export the latest forecasts.
 import argparse
 import logging
 from pathlib import Path
@@ -35,6 +36,7 @@ def calculate_metrics(
     }
 
 
+# Score both models against the same observed test targets at each horizon.
 def evaluate_test_predictions(
     data: pd.DataFrame,
     predictions: pd.DataFrame,
@@ -59,6 +61,7 @@ def evaluate_test_predictions(
             keys + [target_column],
         ]
 
+        # Keep every test target in the join so missing predictions surface as errors.
         merged = actual.merge(
             predictions[
                 keys + [
@@ -105,6 +108,7 @@ def evaluate_test_predictions(
 
     horizon_metrics = pd.DataFrame(records)
 
+    # Pool all test targets so overall scores reflect the number of samples at each horizon.
     all_actual = np.concatenate(actual_values)
 
     overall_records = []
@@ -137,6 +141,7 @@ def evaluate_test_predictions(
     return horizon_metrics, overall_metrics
 
 
+# Run held-out evaluation and save metrics alongside forecasts for the latest origin.
 def run_pipeline(
     input_path: Path,
     policy_path: Path,
