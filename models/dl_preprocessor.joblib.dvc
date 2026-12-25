@@ -1,0 +1,5 @@
+outs:
+- md5: 9477b5fdbaff9cfead462c6891be5aed
+  size: 2036
+  hash: md5
+  path: dl_preprocessor.joblib

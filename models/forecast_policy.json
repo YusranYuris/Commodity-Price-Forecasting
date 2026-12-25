@@ -10,15 +10,12 @@
         "preprocessor_path": "models/dl_preprocessor.joblib",
         "serving_mode": "shadow"
     },
-    "forecast_horizons": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-    ],
+    "registry": {
+        "name": "commodity-price-forecasting",
+        "champion_alias": "champion",
+        "challenger_alias": "challenger"
+    },
+    "forecast_horizons": [1, 2, 3, 4, 5, 6, 7],
     "horizon_unit": "reporting_period",
     "selection_metric": "MAE",
     "evaluation_period": [

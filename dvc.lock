@@ -1,0 +1,77 @@
+schema: '2.0'
+stages:
+  prepare_data:
+    cmd: python -m commodity_forecasting.pipelines.prepare_data --raw-dir 
+      data/raw --output-dir data/processed
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 98d6aef8f9716febd3a115a217998e06.dir
+      size: 2392540
+      nfiles: 21
+    - path: ml/pyproject.toml
+      hash: md5
+      md5: 079edc26cd3c5a886c87494013b5f682
+      size: 492
+    - path: ml/src/commodity_forecasting/config.py
+      hash: md5
+      md5: d623d8caebe2db72c473725bbf1bed8d
+      size: 2862
+    - path: ml/src/commodity_forecasting/data/preparation.py
+      hash: md5
+      md5: a8387a9879de3d1d7439e4705692d987
+      size: 7559
+    - path: ml/src/commodity_forecasting/pipelines/prepare_data.py
+      hash: md5
+      md5: 4a479f07b80ec0e75fc5fea794519a20
+      size: 4139
+    outs:
+    - path: data/processed/cleaned_prices.csv.gz
+      hash: md5
+      md5: 613ec4c6a1675ddaadd359b820512b70
+      size: 6936613
+    - path: data/processed/national_prices.csv.gz
+      hash: md5
+      md5: c584a67a974ca8568a69d9956b609903
+      size: 68928
+  build_dataset:
+    cmd: python -m commodity_forecasting.pipelines.build_dataset --input 
+      data/processed/cleaned_prices.csv.gz --output-dir data/processed
+    deps:
+    - path: data/processed/cleaned_prices.csv.gz
+      hash: md5
+      md5: 613ec4c6a1675ddaadd359b820512b70
+      size: 6936613
+    - path: ml/pyproject.toml
+      hash: md5
+      md5: 079edc26cd3c5a886c87494013b5f682
+      size: 492
+    - path: ml/src/commodity_forecasting/config.py
+      hash: md5
+      md5: d623d8caebe2db72c473725bbf1bed8d
+      size: 2862
+    - path: ml/src/commodity_forecasting/features/engineering.py
+      hash: md5
+      md5: 864328847a6d1055676f21995cb7baf7
+      size: 3609
+    - path: ml/src/commodity_forecasting/features/targets.py
+      hash: md5
+      md5: 5551c7dbf47d3ecb7a390237ca6958d7
+      size: 3714
+    - path: ml/src/commodity_forecasting/pipelines/build_dataset.py
+      hash: md5
+      md5: 1d44d505ca60d2cc80012e7f511e146a
+      size: 4760
+    - path: ml/src/commodity_forecasting/pipelines/prepare_data.py
+      hash: md5
+      md5: 4a479f07b80ec0e75fc5fea794519a20
+      size: 4139
+    outs:
+    - path: data/processed/modeling_config.json
+      hash: md5
+      md5: b8b4a4e824979cf3b313d9c88e090bb3
+      size: 2059
+    - path: data/processed/modeling_dataset.csv.gz
+      hash: md5
+      md5: 803bc5ee792de4fbfc8bf2be30b46e3d
+      size: 28358616

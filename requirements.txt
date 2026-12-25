@@ -11,3 +11,8 @@ scipy==1.15.3
 joblib==1.4.2
 ipykernel==6.30.1
 pandera[pandas]==0.24.0
+dvc[s3]==3.67.1
+mlflow==3.19.0
+psycopg2-binary==2.9.13
+boto3==1.43.117
+python-dotenv==1.2.4

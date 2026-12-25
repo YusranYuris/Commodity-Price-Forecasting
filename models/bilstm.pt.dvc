@@ -1,0 +1,5 @@
+outs:
+- md5: aec7a4f7d094441d9b86be18c957093c
+  size: 107233
+  hash: md5
+  path: bilstm.pt

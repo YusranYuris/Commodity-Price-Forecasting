@@ -1,0 +1,26 @@
+stages:
+  prepare_data:
+    cmd: python -m commodity_forecasting.pipelines.prepare_data --raw-dir data/raw --output-dir data/processed
+    deps:
+      - data/raw
+      - ml/pyproject.toml
+      - ml/src/commodity_forecasting/config.py
+      - ml/src/commodity_forecasting/data/preparation.py
+      - ml/src/commodity_forecasting/pipelines/prepare_data.py
+    outs:
+      - data/processed/cleaned_prices.csv.gz
+      - data/processed/national_prices.csv.gz
+
+  build_dataset:
+    cmd: python -m commodity_forecasting.pipelines.build_dataset --input data/processed/cleaned_prices.csv.gz --output-dir data/processed
+    deps:
+      - data/processed/cleaned_prices.csv.gz
+      - ml/pyproject.toml
+      - ml/src/commodity_forecasting/config.py
+      - ml/src/commodity_forecasting/features/engineering.py
+      - ml/src/commodity_forecasting/features/targets.py
+      - ml/src/commodity_forecasting/pipelines/prepare_data.py
+      - ml/src/commodity_forecasting/pipelines/build_dataset.py
+    outs:
+      - data/processed/modeling_dataset.csv.gz
+      - data/processed/modeling_config.json
