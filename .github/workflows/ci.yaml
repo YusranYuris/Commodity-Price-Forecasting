@@ -1,0 +1,53 @@
+name: Continuous Integration
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Backend CI
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install backend dependencies
+        working-directory: backend
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Run backend tests
+        working-directory: backend
+        run: python -m pytest tests -v
+
+      - name: Build Docker image
+        run: docker build -t commodity-forecasting-backend:ci ./backend
+
+      - name: Validate Docker container
+        run: |
+          docker run -d --name backend-ci \
+            -p 127.0.0.1:8000:8000 \
+            commodity-forecasting-backend:ci
+
+          trap 'docker logs --tail 30 backend-ci; docker rm -f backend-ci' EXIT
+
+          curl --fail --silent --show-error \
+            --retry 10 --retry-connrefused --retry-delay 1 \
+            http://127.0.0.1:8000/health
