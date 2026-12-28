@@ -267,3 +267,12 @@ def test_database_connection_error(client, monkeypatch):
 
     assert response.status_code == 503
     assert response.json()["detail"] == "Database unavailable"
+
+def test_version(client, monkeypatch):
+    monkeypatch.setenv("APP_GIT_SHA", "test-commit")
+
+    response = client.get("/version")
+
+    assert response.status_code == 200
+    assert response.json()["version"] == main.app.version
+    assert response.json()["commit"] == "test-commit"

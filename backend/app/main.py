@@ -1,5 +1,6 @@
 # Entry point for the commodity price forecasting API.
 
+import os
 import logging
 
 import psycopg2
@@ -61,3 +62,11 @@ async def database_error_handler(request: Request, exc: Exception):
         status_code=503,
         content={"detail": "Database unavailable"},
     )
+
+# Return the deployed application version
+@app.get("/version", tags=["Health"])
+def get_version() -> dict[str, str]:
+    return {
+        "version": app.version,
+        "commit": os.getenv("APP_GIT_SHA", "local"),
+    }

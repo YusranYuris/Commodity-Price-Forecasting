@@ -115,6 +115,7 @@ jobs:
       - name: Build release image
         run: |
           docker build \
+            --build-arg "APP_GIT_SHA=${GITHUB_SHA}" \
             --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
             --label "org.opencontainers.image.revision=${GITHUB_SHA}" \
             -t "$IMAGE_NAME:sha-$GITHUB_SHA" \
@@ -136,6 +137,10 @@ jobs:
             --connect-timeout 2 \
             --max-time 3 \
             http://127.0.0.1:8000/health
+
+          curl --fail --silent --show-error \
+            http://127.0.0.1:8000/version \
+            | python -c 'import json, os, sys; assert json.load(sys.stdin)["commit"] == os.environ["GITHUB_SHA"]'
 
       - name: Log in to GHCR
         env:

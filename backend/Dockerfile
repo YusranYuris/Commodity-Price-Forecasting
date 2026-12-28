@@ -19,6 +19,10 @@ COPY app/ ./app/
 # Copy the Supabase CA certificate
 COPY certs/prod-supabase.crt ./certs/prod-supabase.crt
 
+# Store release information
+ARG APP_GIT_SHA=local
+ENV APP_GIT_SHA=${APP_GIT_SHA}
+
 USER appuser
 
 EXPOSE 8000
