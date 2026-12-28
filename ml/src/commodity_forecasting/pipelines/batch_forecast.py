@@ -179,7 +179,21 @@ def resolve_models():
     if champion_version == challenger_version:
         raise ValueError("Champion and Challenger must be different versions.")
 
-    return policy, name, champion_version, challenger_version, policy_version
+    # Read the active champion algorithm from the registry.
+    champion_algorithm = (
+        versions[0].tags or {}
+    ).get("algorithm")
+
+    if not champion_algorithm:
+        raise ValueError("Champion algorithm metadata is missing.")
+
+    return (
+        champion_algorithm,
+        name,
+        champion_version,
+        challenger_version,
+        policy_version,
+    )
 
 
 def predict_model(name, version, model_input, eligible, origin_date):
@@ -423,7 +437,7 @@ def main():
     if len(origins) != len(series):
         raise ValueError("Latest reporting period has incomplete series coverage.")
 
-    policy, name, champion_version, challenger_version, policy_version = (
+    champion_algorithm, name, champion_version, challenger_version, policy_version = (
         resolve_models()
     )
 
@@ -476,7 +490,7 @@ def main():
         origin_date,
     )
 
-    if policy["champion"].get("strategy") == "persistence" and not eligible.empty:
+    if champion_algorithm == "Naive Forecast" and not eligible.empty:
         anchors = (
             eligible.set_index(GROUP_KEYS)["price"]
             .sort_index()
