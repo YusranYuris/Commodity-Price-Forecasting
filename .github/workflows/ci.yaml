@@ -49,5 +49,9 @@ jobs:
           trap 'docker logs --tail 30 backend-ci; docker rm -f backend-ci' EXIT
 
           curl --fail --silent --show-error \
-            --retry 10 --retry-connrefused --retry-delay 1 \
+            --retry 15 \
+            --retry-all-errors \
+            --retry-delay 2 \
+            --connect-timeout 2 \
+            --max-time 3 \
             http://127.0.0.1:8000/health
