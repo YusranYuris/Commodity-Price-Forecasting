@@ -515,6 +515,76 @@ def list_versions():
 
     print(pd.DataFrame(records).to_string(index=False))
 
+# Select a newer retrained candidate after the current challenger is evaluated.
+def activate_latest_candidate():
+    client = configure_tracking()
+
+    active_versions = get_active_versions(client)
+
+    versions = client.search_model_versions(
+        f"name = '{REGISTRY_MODEL_NAME}'"
+    )
+
+    active_dates = [
+        date.fromisoformat(HISTORICAL_END_DATE)
+    ]
+
+    for model in versions:
+        if int(model.version) in active_versions:
+            data_end = (model.tags or {}).get(
+                "retraining_data_end"
+            )
+
+            if data_end:
+                active_dates.append(
+                    date.fromisoformat(data_end)
+                )
+
+    candidates = []
+
+    for model in versions:
+        tags = model.tags or {}
+        data_end = tags.get("retraining_data_end")
+
+        if (
+            int(model.version) not in active_versions
+            and model.status == "READY"
+            and tags.get("role_at_registration") == "candidate"
+            and tags.get("inference_validation") == "passed"
+            and data_end
+            and date.fromisoformat(data_end) > max(active_dates)
+        ):
+            candidates.append((
+                date.fromisoformat(data_end),
+                int(model.version),
+            ))
+
+    if not candidates:
+        print("SKIP ACTIVATION: No newer validated candidate.")
+        return False
+
+    # Give the current challenger enough time to complete its evaluation.
+    state = get_promotion_state()
+    summary = state["summary"]
+    coverage = calculate_coverage(summary)
+
+    if (
+        summary["origin_count"].min() < MIN_ORIGINS
+        or coverage.isna().any()
+        or (coverage < MIN_COVERAGE_PCT).any()
+        or not np.isfinite(
+            summary[["champion_mae", "challenger_mae"]]
+            .to_numpy(dtype=float)
+        ).all()
+        or state["should_promote"]
+    ):
+        print("SKIP ACTIVATION: Current challenger requires review.")
+        return False
+
+    _, latest_version = max(candidates)
+
+    return activate_candidate(latest_version)
+
 def main():
     parser = argparse.ArgumentParser(
         description="Manage model promotion and challenger activation"
@@ -525,8 +595,12 @@ def main():
     mode.add_argument("--apply", action="store_true")
     mode.add_argument("--activate-candidate", type=int)
     mode.add_argument("--list", action="store_true", dest="list_versions")
+    mode.add_argument("--activate-latest", action="store_true")
 
     args = parser.parse_args()
+    if args.activate_latest:
+        activate_latest_candidate()
+        return
 
     if args.list_versions:
         list_versions()

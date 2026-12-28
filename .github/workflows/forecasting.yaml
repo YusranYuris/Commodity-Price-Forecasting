@@ -1,0 +1,116 @@
+name: Forecasting Pipeline
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "20 12 * * 1-5"
+
+  push:
+    branches: [main]
+    paths:
+      - "data/raw.dvc"
+      - "data/source_snapshots.dvc"
+      - "dvc.lock"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-forecasting
+  cancel-in-progress: false
+
+jobs:
+  forecasting:
+    name: Production Forecasting
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install CPU PyTorch
+        run: |
+          TORCH_REQUIREMENT=$(grep '^torch==' ml/requirements-ci.txt)
+
+          python -m pip install \
+            --index-url https://download.pytorch.org/whl/cpu \
+            "$TORCH_REQUIREMENT"
+
+      - name: Install pipeline dependencies
+        run: |
+          python -m pip install \
+            -r ml/requirements-ci.txt \
+            -r ml/requirements-dev.txt \
+            "dvc[s3]==3.67.1" \
+            "boto3==1.43.117" \
+            "psycopg2-binary==2.9.13"
+
+          python -m pip install -e ./ml --no-deps
+
+      - name: Validate pipeline tests
+        run: python -m pytest ml/tests -q
+
+      - name: Pull versioned dataset
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.DVC_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.DVC_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: ${{ secrets.AWS_DEFAULT_REGION }}
+        run: |
+          dvc pull -r b2 prepare_data build_dataset
+
+      - name: Prepare database certificate
+        env:
+          FORECAST_DB_SSL_CERT: ${{ secrets.FORECAST_DB_SSL_CERT }}
+        run: |
+          test -n "$FORECAST_DB_SSL_CERT"
+
+          printf '%s\n' "$FORECAST_DB_SSL_CERT" \
+            > "$RUNNER_TEMP/prod-supabase.crt"
+
+      - name: Run production pipelines
+        env:
+          MLFLOW_TRACKING_URI: ${{ secrets.MLFLOW_TRACKING_URI }}
+          MLFLOW_ARTIFACT_ROOT: ${{ secrets.MLFLOW_ARTIFACT_ROOT }}
+          MLFLOW_S3_ENDPOINT_URL: ${{ secrets.MLFLOW_S3_ENDPOINT_URL }}
+          MLFLOW_EXPERIMENT_NAME: commodity-price-forecasting
+
+          AWS_DEFAULT_REGION: ${{ secrets.AWS_DEFAULT_REGION }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+
+          MLFLOW_SQLALCHEMYSTORE_POOL_SIZE: "2"
+          MLFLOW_SQLALCHEMYSTORE_MAX_OVERFLOW: "0"
+          MLFLOW_SQLALCHEMYSTORE_POOL_RECYCLE: "30"
+
+          FORECAST_DB_HOST: ${{ secrets.FORECAST_DB_HOST }}
+          FORECAST_DB_PORT: ${{ secrets.FORECAST_DB_PORT }}
+          FORECAST_DB_NAME: ${{ secrets.FORECAST_DB_NAME }}
+          FORECAST_DB_USER: ${{ secrets.FORECAST_DB_USER }}
+          FORECAST_DB_PASSWORD: ${{ secrets.FORECAST_DB_PASSWORD }}
+          FORECAST_DB_SSLROOTCERT: ${{ runner.temp }}/prod-supabase.crt
+
+        run: |
+          set -euo pipefail
+
+          python -m commodity_forecasting.pipelines.sync_prices
+
+          python -m commodity_forecasting.pipelines.batch_forecast
+
+          python -m commodity_forecasting.pipelines.log_monitoring
+
+          python -m commodity_forecasting.pipelines.promote_model --apply
+
+          python -m commodity_forecasting.pipelines.retrain_model --apply --device cpu
+
+          python -m commodity_forecasting.pipelines.promote_model --activate-latest
