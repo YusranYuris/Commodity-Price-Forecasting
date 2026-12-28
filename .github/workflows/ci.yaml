@@ -110,7 +110,7 @@ jobs:
 
       - name: Set image name
         run: |
-          echo "IMAGE_NAME=ghcr.io/${GITHUB_REPOSITORY,,}-backend" >> "$GITHUB_ENV"
+          echo "IMAGE_NAME=ghcr.io/${GITHUB_REPOSITORY,,}-backend-release" >> "$GITHUB_ENV"
 
       - name: Build release image
         run: |
