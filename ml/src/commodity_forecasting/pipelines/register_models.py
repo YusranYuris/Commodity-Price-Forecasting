@@ -690,6 +690,22 @@ def register_candidate(
 
         log_lineage(input_path)
 
+        # Record the dataset lineage for automated retraining runs.
+        retraining = metadata.get("retraining")
+
+        if retraining:
+            mlflow.log_params(retraining)
+
+            mlflow.log_artifact(
+                str(input_path.parent / "modeling_config.json"),
+                artifact_path="training",
+            )
+
+            mlflow.log_artifacts(
+                str(input_path.parent / "lineage"),
+                artifact_path="lineage",
+            )
+
         registered = log_and_register(
             client=client,
             python_model=BiLSTMRegistryModel(),
@@ -699,6 +715,14 @@ def register_candidate(
             expected=expected,
             artifacts=artifacts,
         )
+
+        if retraining:
+            client.set_model_version_tag(
+                REGISTRY_MODEL_NAME,
+                registered.version,
+                "retraining_data_end",
+                retraining["retraining_data_end"],
+            )
 
     print("\nCANDIDATE REGISTERED")
     print(f"Version: {registered.version}")

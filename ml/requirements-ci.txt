@@ -9,3 +9,4 @@ python-dotenv==1.2.5
 tqdm==4.70.2
 pandera[pandas]==0.24.0
 torch==2.9.1
+psycopg2-binary==2.9.13
