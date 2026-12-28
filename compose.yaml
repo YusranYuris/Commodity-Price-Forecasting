@@ -1,0 +1,19 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+
+    image: commodity-forecasting-backend:local
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    env_file:
+      - ./backend/.env
+
+    environment:
+      API_DB_SSLROOTCERT: /certs/prod-supabase.crt
+
+    volumes:
+      - ./database/certs:/certs:ro
