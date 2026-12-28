@@ -87,3 +87,71 @@ jobs:
 
       - name: Run ML pipeline tests
         run: python -m pytest ml/tests -v
+
+
+  publish:
+    name: Publish Backend Image
+    needs: [backend, ml]
+
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set image name
+        run: |
+          echo "IMAGE_NAME=ghcr.io/${GITHUB_REPOSITORY,,}-backend" >> "$GITHUB_ENV"
+
+      - name: Build release image
+        run: |
+          docker build \
+            --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
+            --label "org.opencontainers.image.revision=${GITHUB_SHA}" \
+            -t "$IMAGE_NAME:sha-$GITHUB_SHA" \
+            -t "$IMAGE_NAME:latest" \
+            ./backend
+
+      - name: Validate release image
+        run: |
+          docker run -d --name backend-release \
+            -p 127.0.0.1:8000:8000 \
+            "$IMAGE_NAME:sha-$GITHUB_SHA"
+
+          trap 'docker logs --tail 30 backend-release; docker rm -f backend-release' EXIT
+
+          curl --fail --silent --show-error \
+            --retry 15 \
+            --retry-all-errors \
+            --retry-delay 2 \
+            --connect-timeout 2 \
+            --max-time 3 \
+            http://127.0.0.1:8000/health
+
+      - name: Log in to GHCR
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$GITHUB_TOKEN" | docker login ghcr.io \
+            --username "$GITHUB_ACTOR" \
+            --password-stdin
+
+      - name: Push Docker image
+        run: |
+          docker push "$IMAGE_NAME:sha-$GITHUB_SHA"
+          docker push "$IMAGE_NAME:latest"
+
+          echo "Published: $IMAGE_NAME:sha-$GITHUB_SHA"
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
