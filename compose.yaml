@@ -13,7 +13,4 @@ services:
       - ./backend/.env
 
     environment:
-      API_DB_SSLROOTCERT: /certs/prod-supabase.crt
-
-    volumes:
-      - ./database/certs:/certs:ro
+      API_DB_SSLROOTCERT: /app/certs/prod-supabase.crt

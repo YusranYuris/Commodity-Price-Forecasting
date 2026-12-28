@@ -1,7 +1,8 @@
 FROM python:3.11-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
-    PYTHONUNBUFFERED=1
+    PYTHONUNBUFFERED=1 \
+    API_DB_SSLROOTCERT=/app/certs/prod-supabase.crt
 
 WORKDIR /app
 
@@ -12,8 +13,11 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Create a non-root application user
 RUN useradd --create-home --uid 10001 appuser
 
-# Copy the application source code
+# Copy application source code
 COPY app/ ./app/
+
+# Copy the Supabase CA certificate
+COPY certs/prod-supabase.crt ./certs/prod-supabase.crt
 
 USER appuser
 

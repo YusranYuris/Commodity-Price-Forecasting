@@ -2,6 +2,7 @@
 !requirements.txt
 !app/
 !app/**
+!certs/
 
 **/__pycache__/
 **/*.pyc
@@ -9,3 +10,5 @@
 **/*.crt
 **/*.pem
 **/*.key
+
+!certs/prod-supabase.crt
