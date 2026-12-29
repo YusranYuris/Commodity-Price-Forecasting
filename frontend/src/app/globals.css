@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Application color palette */
+@theme {
+  --color-background: #F7F8F5;
+  --color-surface: #FFFFFF;
+
+  --color-foreground: #182825;
+  --color-muted: #64736D;
+  --color-border: #DDE4DF;
+
+  --color-brand: #176B5B;
+  --color-brand-hover: #125447;
+  --color-brand-soft: #E8F0EC;
+
+  --color-success: #227451;
+  --color-warning: #B7791F;
+  --color-danger: #B34C45;
+
+  --color-chart-actual: #263E49;
+  --color-chart-champion: #167D6C;
+  --color-chart-challenger: #B7791F;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-background font-sans text-foreground antialiased;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+::selection {
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
 }
