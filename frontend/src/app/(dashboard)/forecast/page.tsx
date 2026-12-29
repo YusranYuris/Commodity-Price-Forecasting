@@ -23,6 +23,8 @@ import {
   selectForecastSeries,
 } from "@/lib/forecast";
 
+import { ForecastChart } from "@/components/forecast/forecast-chart";
+
 export const metadata: Metadata = {
   title: "Forecast Explorer",
 };
@@ -101,6 +103,8 @@ export default async function ForecastPage({
           forecast={forecast}
           latestRun={overview.latest_run}
         />
+
+        <ForecastChart history={history} forecast={forecast} />
 
         <ForecastDetails forecast={forecast} />
       </div>
