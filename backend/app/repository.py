@@ -193,3 +193,267 @@ def get_series_forecast(series_id: int):
         "reason": status["reason"],
         "points": points,
     }
+
+# Retrieve market prices, reporting coverage, and forecast availability.
+def get_market_overview():
+    with read_cursor() as cursor:
+        try:
+            latest_run = select_latest_run(cursor)
+
+        except RecordNotFound:
+            latest_run = None
+
+        # Retrieve coverage for the seven most recent reporting periods.
+        cursor.execute("""
+            WITH recent_periods AS (
+                SELECT
+                    reporting_period,
+                    reporting_date
+                FROM forecasting.reporting_calendar
+                ORDER BY reporting_period DESC
+                LIMIT 7
+            )
+            SELECT
+                c.reporting_period,
+                c.reporting_date,
+                COUNT(p.price) AS observed_prices
+            FROM recent_periods c
+            LEFT JOIN forecasting.price_observations p
+                ON p.reporting_period = c.reporting_period
+            GROUP BY
+                c.reporting_period,
+                c.reporting_date
+            ORDER BY c.reporting_period
+        """)
+
+        recent_coverage = cursor.fetchall()
+
+        latest = (
+            recent_coverage[-1]
+            if recent_coverage
+            else None
+        )
+
+        previous = (
+            recent_coverage[-2]
+            if len(recent_coverage) >= 2
+            else None
+        )
+
+        latest_period = (
+            latest["reporting_period"] if latest else None
+        )
+
+        previous_period = (
+            previous["reporting_period"] if previous else None
+        )
+
+        run_id = latest_run["run_id"] if latest_run else None
+
+        # Retrieve current prices and the most recent actual observations.
+        cursor.execute("""
+            SELECT
+                s.series_id,
+                s.province,
+                s.commodity,
+                s.category,
+                s.market_type,
+                s.unit,
+
+                p_latest.price AS latest_period_price,
+                p_previous.price AS previous_period_price,
+
+                last_price.price AS last_observed_price,
+                last_price.reporting_date AS last_observed_date,
+
+                CASE
+                    WHEN p_latest.price IS NOT NULL
+                        AND p_previous.price > 0
+                    THEN (
+                        p_latest.price / p_previous.price - 1
+                    ) * 100.0
+                    ELSE NULL
+                END AS price_change_pct,
+
+                fs.eligible AS forecast_eligible,
+                fs.reason AS forecast_reason
+
+            FROM forecasting.series s
+
+            LEFT JOIN forecasting.price_observations p_latest
+                ON p_latest.series_id = s.series_id
+                AND p_latest.reporting_period = %s
+
+            LEFT JOIN forecasting.price_observations p_previous
+                ON p_previous.series_id = s.series_id
+                AND p_previous.reporting_period = %s
+
+            LEFT JOIN LATERAL (
+                SELECT
+                    p.price,
+                    c.reporting_date
+                FROM forecasting.price_observations p
+                JOIN forecasting.reporting_calendar c
+                    ON c.reporting_period = p.reporting_period
+                WHERE p.series_id = s.series_id
+                    AND p.price IS NOT NULL
+                ORDER BY p.reporting_period DESC
+                LIMIT 1
+            ) last_price ON TRUE
+
+            LEFT JOIN forecasting.forecast_series_status fs
+                ON fs.series_id = s.series_id
+                AND fs.run_id = %s
+
+            ORDER BY s.commodity, s.province
+        """, (
+            latest_period,
+            previous_period,
+            run_id,
+        ))
+
+        prices = cursor.fetchall()
+
+    return {
+        "latest_reporting_date": (
+            latest["reporting_date"] if latest else None
+        ),
+        "previous_reporting_date": (
+            previous["reporting_date"] if previous else None
+        ),
+        "latest_run": latest_run,
+        "recent_coverage": recent_coverage,
+        "prices": prices,
+    }
+
+# Retrieve market prices, reporting coverage, and forecast availability.
+def get_market_overview():
+    with read_cursor() as cursor:
+        try:
+            latest_run = select_latest_run(cursor)
+
+        except RecordNotFound:
+            latest_run = None
+
+        # Retrieve coverage for the seven most recent reporting periods.
+        cursor.execute("""
+            WITH recent_periods AS (
+                SELECT
+                    reporting_period,
+                    reporting_date
+                FROM forecasting.reporting_calendar
+                ORDER BY reporting_period DESC
+                LIMIT 7
+            )
+            SELECT
+                c.reporting_period,
+                c.reporting_date,
+                COUNT(p.price) AS observed_prices
+            FROM recent_periods c
+            LEFT JOIN forecasting.price_observations p
+                ON p.reporting_period = c.reporting_period
+            GROUP BY
+                c.reporting_period,
+                c.reporting_date
+            ORDER BY c.reporting_period
+        """)
+
+        recent_coverage = cursor.fetchall()
+
+        latest = (
+            recent_coverage[-1]
+            if recent_coverage
+            else None
+        )
+
+        previous = (
+            recent_coverage[-2]
+            if len(recent_coverage) >= 2
+            else None
+        )
+
+        latest_period = (
+            latest["reporting_period"] if latest else None
+        )
+
+        previous_period = (
+            previous["reporting_period"] if previous else None
+        )
+
+        run_id = latest_run["run_id"] if latest_run else None
+
+        # Retrieve current prices and the most recent actual observations.
+        cursor.execute("""
+            SELECT
+                s.series_id,
+                s.province,
+                s.commodity,
+                s.category,
+                s.market_type,
+                s.unit,
+
+                p_latest.price AS latest_period_price,
+                p_previous.price AS previous_period_price,
+
+                last_price.price AS last_observed_price,
+                last_price.reporting_date AS last_observed_date,
+
+                CASE
+                    WHEN p_latest.price IS NOT NULL
+                        AND p_previous.price > 0
+                    THEN (
+                        p_latest.price / p_previous.price - 1
+                    ) * 100.0
+                    ELSE NULL
+                END AS price_change_pct,
+
+                fs.eligible AS forecast_eligible,
+                fs.reason AS forecast_reason
+
+            FROM forecasting.series s
+
+            LEFT JOIN forecasting.price_observations p_latest
+                ON p_latest.series_id = s.series_id
+                AND p_latest.reporting_period = %s
+
+            LEFT JOIN forecasting.price_observations p_previous
+                ON p_previous.series_id = s.series_id
+                AND p_previous.reporting_period = %s
+
+            LEFT JOIN LATERAL (
+                SELECT
+                    p.price,
+                    c.reporting_date
+                FROM forecasting.price_observations p
+                JOIN forecasting.reporting_calendar c
+                    ON c.reporting_period = p.reporting_period
+                WHERE p.series_id = s.series_id
+                    AND p.price IS NOT NULL
+                ORDER BY p.reporting_period DESC
+                LIMIT 1
+            ) last_price ON TRUE
+
+            LEFT JOIN forecasting.forecast_series_status fs
+                ON fs.series_id = s.series_id
+                AND fs.run_id = %s
+
+            ORDER BY s.commodity, s.province
+        """, (
+            latest_period,
+            previous_period,
+            run_id,
+        ))
+
+        prices = cursor.fetchall()
+
+    return {
+        "latest_reporting_date": (
+            latest["reporting_date"] if latest else None
+        ),
+        "previous_reporting_date": (
+            previous["reporting_date"] if previous else None
+        ),
+        "latest_run": latest_run,
+        "recent_coverage": recent_coverage,
+        "prices": prices,
+    }

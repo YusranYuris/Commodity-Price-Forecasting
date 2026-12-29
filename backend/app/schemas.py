@@ -4,6 +4,12 @@ from typing import Literal
 
 from pydantic import BaseModel
 
+ForecastReason = Literal[
+    "missing_actual_price",
+    "features_not_ready",
+    "sequence_not_ready"
+]
+
 class Series(BaseModel):
     series_id: int
     province: str
@@ -49,9 +55,31 @@ class SeriesForecast(BaseModel):
     run: ForecastRun
     origin_price: float | None
     eligible: bool
-    reason: Literal[
-        "missing_actual_price",
-        "features_not_ready",
-        "sequence_not_ready"
-    ] | None
+    reason: ForecastReason| None
     points: list[ForecastPoint]
+
+# Market prices and forecast availability for a single series.
+class MarketPrice(Series):
+    latest_period_price: float | None
+    previous_period_price: float | None
+    last_observed_price: float | None
+    last_observed_date: date | None
+    price_change_pct: float | None
+    forecast_eligible: bool | None
+    forecast_reason: ForecastReason | None
+
+
+# Actual price availability for a reporting period.
+class ReportingCoverage(BaseModel):
+    reporting_period: int
+    reporting_date: date
+    observed_prices: int
+
+
+# Consolidated market overview response.
+class MarketOverview(BaseModel):
+    latest_reporting_date: date | None
+    previous_reporting_date: date | None
+    latest_run: ForecastRun | None
+    recent_coverage: list[ReportingCoverage]
+    prices: list[MarketPrice]

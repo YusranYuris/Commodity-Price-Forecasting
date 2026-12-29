@@ -276,3 +276,95 @@ def test_version(client, monkeypatch):
     assert response.status_code == 200
     assert response.json()["version"] == main.app.version
     assert response.json()["commit"] == "test-commit"
+
+@pytest.mark.parametrize("has_run", [True, False])
+def test_market_overview(client, monkeypatch, has_run):
+    overview = {
+        "latest_reporting_date": "2026-12-24",
+        "previous_reporting_date": "2026-12-23",
+        "latest_run": RUN if has_run else None,
+        "recent_coverage": [
+            {
+                "reporting_period": 99,
+                "reporting_date": "2026-12-23",
+                "observed_prices": 2,
+            },
+            {
+                "reporting_period": 100,
+                "reporting_date": "2026-12-24",
+                "observed_prices": 1,
+            },
+        ],
+        "prices": [
+            {
+                **SERIES,
+                "latest_period_price": 21000.0,
+                "previous_period_price": 20000.0,
+                "last_observed_price": 21000.0,
+                "last_observed_date": "2026-12-24",
+                "price_change_pct": 5.0,
+                "forecast_eligible": True if has_run else None,
+                "forecast_reason": None,
+            },
+            {
+                **SERIES,
+                "series_id": 2,
+                "province": "Jawa Timur",
+                "latest_period_price": None,
+                "previous_period_price": 20000.0,
+                "last_observed_price": 20000.0,
+                "last_observed_date": "2026-12-23",
+                "price_change_pct": None,
+                "forecast_eligible": False if has_run else None,
+                "forecast_reason": (
+                    "missing_actual_price" if has_run else None
+                ),
+            },
+        ],
+    }
+
+    monkeypatch.setattr(
+        repository,
+        "get_market_overview",
+        lambda: overview,
+    )
+
+    response = client.get("/api/v1/overview")
+    body = response.json()
+
+    assert response.status_code == 200
+    assert len(body["prices"]) == 2
+    assert len(body["recent_coverage"]) == 2
+
+    assert body["prices"][0]["price_change_pct"] == 5.0
+
+    missing_price = body["prices"][1]
+
+    assert missing_price["latest_period_price"] is None
+    assert missing_price["price_change_pct"] is None
+    assert missing_price["last_observed_price"] == 20000.0
+    assert missing_price["last_observed_date"] == "2026-12-23"
+
+    if has_run:
+        assert body["latest_run"]["run_id"] == 1
+        assert missing_price["forecast_eligible"] is False
+
+    else:
+        assert body["latest_run"] is None
+        assert missing_price["forecast_eligible"] is None
+
+
+def test_market_overview_database_error(client, monkeypatch):
+    def mock_error():
+        raise psycopg2.OperationalError("Connection failed")
+
+    monkeypatch.setattr(
+        repository,
+        "get_market_overview",
+        mock_error,
+    )
+
+    response = client.get("/api/v1/overview")
+
+    assert response.status_code == 503
+    assert response.json()["detail"] == "Database unavailable"

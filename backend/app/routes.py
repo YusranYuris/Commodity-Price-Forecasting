@@ -9,6 +9,7 @@ from app.schemas import (
     PriceHistory,
     ForecastRun,
     SeriesForecast,
+    MarketOverview,
 )
 
 router = APIRouter(prefix="/api/v1")
@@ -71,3 +72,11 @@ def get_series_forecast(series_id: SeriesId):
             status_code=404,
             detail=str(exc),
         ) from None
+
+@router.get(
+    "/overview",
+    response_model=MarketOverview,
+    tags=["Overview"],
+)
+def get_market_overview():
+    return repository.get_market_overview()
