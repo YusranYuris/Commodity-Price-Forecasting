@@ -71,6 +71,39 @@ export const seriesForecastSchema = z.object({
   points: z.array(forecastPointSchema),
 });
 
+// Market overview response
+export const marketPriceSchema = seriesSchema.extend({
+  latest_period_price: z.number().nullable(),
+  previous_period_price: z.number().nullable(),
+  last_observed_price: z.number().nullable(),
+  last_observed_date: z.iso.date().nullable(),
+  price_change_pct: z.number().nullable(),
+  forecast_eligible: z.boolean().nullable(),
+  forecast_reason: forecastReasonSchema.nullable(),
+});
+
+export const reportingCoverageSchema = z.object({
+  reporting_period: z.number().int().nonnegative(),
+  reporting_date: z.iso.date(),
+  observed_prices: z.number().int().nonnegative(),
+});
+
+export const marketOverviewSchema = z.object({
+  latest_reporting_date: z.iso.date().nullable(),
+  previous_reporting_date: z.iso.date().nullable(),
+  latest_run: forecastRunSchema.nullable(),
+  recent_coverage: z.array(reportingCoverageSchema),
+  prices: z.array(marketPriceSchema),
+});
+
+export type MarketPrice = z.infer<typeof marketPriceSchema>;
+
+export type ReportingCoverage = z.infer<
+  typeof reportingCoverageSchema
+>;
+
+export type MarketOverview = z.infer<typeof marketOverviewSchema>;
+
 // Infer TypeScript types from the validation schemas.
 export type Series = z.infer<typeof seriesSchema>;
 

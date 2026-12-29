@@ -10,6 +10,7 @@ import {
   seriesForecastSchema,
   seriesIdSchema,
   seriesListSchema,
+  marketOverviewSchema
 } from "./schemas";
 
 // Retrieve available commodity and province combinations.
@@ -46,6 +47,11 @@ export const getSeriesForecast = cache(async (seriesId: number) => {
     `/series/${id}/forecast`,
     seriesForecastSchema,
   );
+});
+
+// Retrieve the consolidated market overview.
+export const getMarketOverview = cache(async () => {
+  return requestApi("/overview", marketOverviewSchema);
 });
 
 async function requestApi<T>(
