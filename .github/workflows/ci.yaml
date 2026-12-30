@@ -13,7 +13,8 @@ permissions:
   contents: read
 
 jobs:
-  frontend-ci:
+  frontend:
+    name: Frontend CI
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
