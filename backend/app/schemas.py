@@ -83,3 +83,77 @@ class MarketOverview(BaseModel):
     latest_run: ForecastRun | None
     recent_coverage: list[ReportingCoverage]
     prices: list[MarketPrice]
+
+class MonitoringRun(BaseModel):
+    run_id: int
+    origin_date: date
+    champion_version: int
+    challenger_version: int
+    total_series: int
+    eligible_series: int
+    coverage_pct: float
+
+
+class MonitoringMetrics(BaseModel):
+    run_id: int
+    horizon: int
+
+    total_points: int
+    pending_period: int
+    missing_actual: int
+    not_prospective: int
+    evaluated: int
+
+    champion_mae: float | None
+    challenger_mae: float | None
+
+    champion_rmse: float | None
+    challenger_rmse: float | None
+
+    champion_mape: float | None
+    challenger_mape: float | None
+
+
+class MonitoringCoverage(BaseModel):
+    reporting_date: date
+    total_series: int
+    observed_prices: int
+    missing_prices: int
+    coverage_pct: float
+
+
+class MonitoringCommodityCoverage(BaseModel):
+    commodity: str
+    total_series: int
+    observed_prices: int
+    missing_prices: int
+    coverage_pct: float
+
+
+class MonitoringDataQuality(BaseModel):
+    quality_ok: bool
+    minimum_coverage_pct: float
+    recent_coverage: list[MonitoringCoverage]
+    commodity_coverage: list[MonitoringCommodityCoverage]
+
+
+class MonitoringDriftBand(BaseModel):
+    change_band: str
+    reference_pct: float
+    recent_pct: float
+
+
+class MonitoringDrift(BaseModel):
+    psi: float | None
+    status: str
+    comparable_series: int
+    provisional: bool
+    comparison: list[MonitoringDriftBand]
+
+
+class ModelMonitoring(BaseModel):
+    latest_run: ForecastRun | None
+    runs: list[MonitoringRun]
+    metrics: list[MonitoringMetrics]
+    data_quality: MonitoringDataQuality
+    drift: MonitoringDrift

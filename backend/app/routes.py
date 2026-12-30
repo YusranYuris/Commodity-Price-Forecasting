@@ -3,13 +3,14 @@ from typing import Annotated
 
 from fastapi import APIRouter, HTTPException, Path, Query
 
-from app import repository
+from app import repository, monitoring_repository
 from app.schemas import (
     Series,
     PriceHistory,
     ForecastRun,
     SeriesForecast,
     MarketOverview,
+    ModelMonitoring
 )
 
 router = APIRouter(prefix="/api/v1")
@@ -80,3 +81,11 @@ def get_series_forecast(series_id: SeriesId):
 )
 def get_market_overview():
     return repository.get_market_overview()
+
+@router.get(
+    "/monitoring",
+    response_model=ModelMonitoring,
+    tags=["Monitoring"],
+)
+def get_model_monitoring():
+    return monitoring_repository.get_model_monitoring()
