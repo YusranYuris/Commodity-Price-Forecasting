@@ -14,6 +14,12 @@
 
 [**Live Demo**](https://commodity-price-forecasting.vercel.app) · [Tech Stack](#tech-stack) · [Architecture](#system-architecture) · [Model Results](#modeling-and-experimentation) · [Getting Started](#getting-started)
 
+> [NOTE!]
+> The live demo is temporarily hosted using Railway's trial plan
+> and is expected to remain available until January 2027.
+> After the trial expires, backend-dependent features may become
+> unavailable. The source code and documentation remain accessible.
+
 This side project explores how historical commodity prices can become a maintainable forecasting system. The focus is the machine learning lifecycle: reproducible datasets, model experimentation, experiment tracking and registry management, batch inference, monitoring, and automated delivery. The web dashboard is the application layer that makes the results accessible.
 
 | Commodities | Provincial labels | Price series | Forecast horizon |
@@ -45,54 +51,7 @@ I wanted to investigate how well historical prices could predict short-term move
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-    subgraph Data["Data and versioning"]
-        PIHPS["PIHPS exports"] --> Intake["Manual intake and validation"]
-        Intake --> DVC["DVC: prepare_data / build_dataset"]
-        DVC <-->|Versioned objects| B2["Backblaze B2"]
-    end
-
-    subgraph ML["Experimentation and model management"]
-        Exp["Jupyter: baseline, ML models, Optuna"]
-        Train["Operational BiLSTM training"]
-        Registry["MLflow: runs, versions, aliases"]
-        Exp -->|Benchmark and bootstrap| Registry
-        Train -->|Validated candidate| Registry
-    end
-
-    subgraph Ops["Forecast operations"]
-        Batch["Price sync and batch inference"]
-        Monitor["Data quality, PSI and model performance"]
-        Gate["Retraining and promotion checks"]
-        Monitor --> Gate
-        Gate -->|Retraining trigger| Train
-    end
-
-    subgraph Serving["Application serving"]
-        DB["Supabase PostgreSQL: forecasting schema"]
-        API["FastAPI on Railway"]
-        Web["Next.js on Vercel"]
-        DB --> API --> Web
-    end
-
-    DVC --> Exp
-    DVC --> Train
-    DVC -->|Locked dataset| Batch
-    Registry -->|Champion and challenger| Batch
-    Registry <-->|Model artifacts| B2
-    Batch -->|Actuals and forecasts| DB
-    DB --> Monitor
-    Monitor -->|Monitoring runs| Registry
-    Gate -->|Approved alias change| Registry
-    Metadata["PostgreSQL: MLflow metadata"] --- Registry
-
-    GH["GitHub Actions: forecasting"] -.-> Batch
-    GH -.-> Monitor
-    GH -.-> Gate
-    CI["GitHub Actions: CI and image publication"] --> GHCR["GHCR"]
-    GHCR -.-> API
-```
+![System Architecture](docs/images/system-architecture.png)
 
 The pipeline generates forecasts in batches and persists the results in PostgreSQL. FastAPI reads those results instead of loading model weights or running inference for every web request. This keeps the serving container independent of the training environment.
 
