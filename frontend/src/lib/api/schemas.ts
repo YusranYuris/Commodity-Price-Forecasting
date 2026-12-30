@@ -118,3 +118,108 @@ export type ForecastReason = z.infer<typeof forecastReasonSchema>;
 export type ForecastPoint = z.infer<typeof forecastPointSchema>;
 
 export type SeriesForecast = z.infer<typeof seriesForecastSchema>;
+
+export const monitoringRunSchema = z.object({
+  run_id: z.number().int().positive(),
+  origin_date: z.iso.date(),
+  champion_version: z.number().int().positive(),
+  challenger_version: z.number().int().positive(),
+  total_series: z.number().int().nonnegative(),
+  eligible_series: z.number().int().nonnegative(),
+  coverage_pct: z.number().min(0).max(100),
+});
+
+export const monitoringMetricsSchema = z.object({
+  run_id: z.number().int().positive(),
+  horizon: z.number().int().min(1).max(7),
+
+  total_points: z.number().int().nonnegative(),
+  pending_period: z.number().int().nonnegative(),
+  missing_actual: z.number().int().nonnegative(),
+  not_prospective: z.number().int().nonnegative(),
+  evaluated: z.number().int().nonnegative(),
+
+  champion_mae: z.number().nullable(),
+  challenger_mae: z.number().nullable(),
+
+  champion_rmse: z.number().nullable(),
+  challenger_rmse: z.number().nullable(),
+
+  champion_mape: z.number().nullable(),
+  challenger_mape: z.number().nullable(),
+});
+
+const monitoringCoverageSchema = z.object({
+  reporting_date: z.iso.date(),
+  total_series: z.number().int().nonnegative(),
+  observed_prices: z.number().int().nonnegative(),
+  missing_prices: z.number().int().nonnegative(),
+  coverage_pct: z.number().min(0).max(100),
+});
+
+const monitoringCommodityCoverageSchema = z.object({
+  commodity: z.string(),
+  total_series: z.number().int().nonnegative(),
+  observed_prices: z.number().int().nonnegative(),
+  missing_prices: z.number().int().nonnegative(),
+  coverage_pct: z.number().min(0).max(100),
+});
+
+const monitoringDataQualitySchema = z.object({
+  quality_ok: z.boolean(),
+  minimum_coverage_pct: z.number(),
+  recent_coverage: z.array(monitoringCoverageSchema),
+  commodity_coverage: z.array(
+    monitoringCommodityCoverageSchema,
+  ),
+});
+
+const monitoringDriftSchema = z.object({
+  psi: z.number().nullable(),
+
+  status: z.enum([
+    "STABLE",
+    "WARNING",
+    "SIGNIFICANT SHIFT",
+    "INSUFFICIENT DATA",
+  ]),
+
+  comparable_series: z.number().int().nonnegative(),
+  provisional: z.boolean(),
+
+  comparison: z.array(
+    z.object({
+      change_band: z.string(),
+      reference_pct: z.number(),
+      recent_pct: z.number(),
+    }),
+  ),
+});
+
+export const modelMonitoringSchema = z.object({
+  latest_run: forecastRunSchema.nullable(),
+  runs: z.array(monitoringRunSchema),
+  metrics: z.array(monitoringMetricsSchema),
+  data_quality: monitoringDataQualitySchema,
+  drift: monitoringDriftSchema,
+});
+
+export type MonitoringRun = z.infer<
+  typeof monitoringRunSchema
+>;
+
+export type MonitoringMetrics = z.infer<
+  typeof monitoringMetricsSchema
+>;
+
+export type MonitoringDataQuality = z.infer<
+  typeof monitoringDataQualitySchema
+>;
+
+export type MonitoringDrift = z.infer<
+  typeof monitoringDriftSchema
+>;
+
+export type ModelMonitoring = z.infer<
+  typeof modelMonitoringSchema
+>;

@@ -10,7 +10,8 @@ import {
   seriesForecastSchema,
   seriesIdSchema,
   seriesListSchema,
-  marketOverviewSchema
+  marketOverviewSchema,
+  modelMonitoringSchema
 } from "./schemas";
 
 // Retrieve available commodity and province combinations.
@@ -121,3 +122,10 @@ class ApiHttpError extends Error {
     this.name = "ApiHttpError";
   }
 }
+
+export const getModelMonitoring = cache(async () => {
+  return requestApi(
+    "/monitoring",
+    modelMonitoringSchema,
+  );
+});
