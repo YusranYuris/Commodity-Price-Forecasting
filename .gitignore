@@ -46,29 +46,6 @@ profile_default/
 htmlcov/
 coverage.xml
 
-# Datasets
-/data/raw/
-/data/processed/
-/data/features/
-/data/modelling/
-/data/modeling/
-
-# Model artifacts
-/models/**/*.pt
-/models/**/*.pth
-/models/**/*.pkl
-/models/**/*.pickle
-/models/**/*.joblib
-/models/**/*.onnx
-/models/**/*.safetensors
-/models/**/*.bin
-/models/**/*.ckpt
-
-# Large experiment reports
-/reports/**/*.csv.gz
-/reports/**/*.parquet
-/reports/**/*predictions*.csv
-
 # DVC
 /.dvc/cache/
 /.dvc/tmp/
@@ -139,6 +116,29 @@ logs/
 Thumbs.db
 Desktop.ini
 
-/data/incoming/
-/data/source_snapshots/
 /database/certs/
+
+# ML datasets
+/ml/data/raw/
+/ml/data/processed/
+/ml/data/features/
+/ml/data/modelling/
+/ml/data/modeling/
+/ml/data/incoming/
+/ml/data/source_snapshots/
+
+# ML model artifacts
+/ml/models/**/*.pt
+/ml/models/**/*.pth
+/ml/models/**/*.pkl
+/ml/models/**/*.pickle
+/ml/models/**/*.joblib
+/ml/models/**/*.onnx
+/ml/models/**/*.safetensors
+/ml/models/**/*.bin
+/ml/models/**/*.ckpt
+
+# Large ML experiment reports
+/ml/reports/**/*.csv.gz
+/ml/reports/**/*.parquet
+/ml/reports/**/*predictions*.csv
