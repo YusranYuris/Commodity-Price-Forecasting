@@ -13,7 +13,7 @@ from commodity_forecasting.tracking import (
     get_or_create_experiment,
 )
 
-from commodity_forecasting.pipelines.monitor_data import (
+from commodity_forecasting.pipelines.monitoring.monitor_data import (
     load_recent_prices,
     summarize_data,
     REFERENCE_PERIODS,
@@ -21,7 +21,7 @@ from commodity_forecasting.pipelines.monitor_data import (
     MIN_COVERAGE_PCT,
 )
 
-from commodity_forecasting.pipelines.monitor_forecasts import (
+from commodity_forecasting.pipelines.monitoring.monitor_forecasts import (
     load_monitoring_data,
 )
 

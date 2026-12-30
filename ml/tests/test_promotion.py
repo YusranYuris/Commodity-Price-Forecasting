@@ -3,7 +3,7 @@
 import pandas as pd
 import pytest
 
-from commodity_forecasting.pipelines.promote_model import (
+from commodity_forecasting.pipelines.registry.promote_model import (
     decide_promotion,
     update_alias_pair,
     apply_promotion,

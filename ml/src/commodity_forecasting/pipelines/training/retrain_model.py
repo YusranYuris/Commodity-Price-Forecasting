@@ -7,7 +7,7 @@ from commodity_forecasting.database import connect_database
 from commodity_forecasting.tracking import configure_tracking
 from commodity_forecasting.models.registry import REGISTRY_MODEL_NAME
 
-from commodity_forecasting.pipelines.monitor_data import (
+from commodity_forecasting.pipelines.monitoring.monitor_data import (
     load_recent_prices,
     summarize_data,
     MIN_COVERAGE_PCT,
@@ -25,15 +25,15 @@ from commodity_forecasting.config import GROUP_KEYS, HORIZONS
 from commodity_forecasting.models.bilstm import valid_sequence_mask
 from commodity_forecasting.models.training import TrainingConfig
 
-from commodity_forecasting.pipelines.batch_forecast import (
+from commodity_forecasting.pipelines.serving.batch_forecast import (
     DATASET_PATH,
     file_sha256,
     verify_price_snapshot,
 )
 
-from commodity_forecasting.pipelines.sync_prices import extract_dimensions
-from commodity_forecasting.pipelines.train_model import run_pipeline
-from commodity_forecasting.pipelines.register_models import register_candidate
+from commodity_forecasting.pipelines.serving.sync_prices import extract_dimensions
+from commodity_forecasting.pipelines.training.train_model import run_pipeline
+from commodity_forecasting.pipelines.registry.register_models import register_candidate
 
 MIN_NEW_PERIODS = 30
 PERIODIC_RETRAIN_PERIODS = 60

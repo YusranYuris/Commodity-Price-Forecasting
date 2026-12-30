@@ -19,7 +19,7 @@ from commodity_forecasting.models.registry import (
     prepare_model_input,
     valid_sequence_mask,
 )
-from commodity_forecasting.pipelines.sync_prices import (
+from commodity_forecasting.pipelines.serving.sync_prices import (
     extract_dimensions,
     stage_observations,
     validate_database,

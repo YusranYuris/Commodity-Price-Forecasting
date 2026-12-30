@@ -2,7 +2,7 @@
 
 import pytest
 
-from commodity_forecasting.pipelines.retrain_model import (
+from commodity_forecasting.pipelines.training.retrain_model import (
     decide_retraining,
     build_retraining_split,
 )

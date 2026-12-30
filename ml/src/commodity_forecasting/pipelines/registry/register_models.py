@@ -38,14 +38,14 @@ from commodity_forecasting.models.registry import (
     prepare_model_input,
 )
 
-from commodity_forecasting.pipelines.evaluate_models import (
+from commodity_forecasting.pipelines.training.evaluate_models import (
     evaluate_test_predictions,
 )
 
 
 logger = logging.getLogger(__name__)
 
-PACKAGE_ROOT = Path(__file__).resolve().parents[1]
+PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 
 
 def file_sha256(path: Path) -> str:

@@ -103,14 +103,14 @@ jobs:
         run: |
           set -euo pipefail
 
-          python -m commodity_forecasting.pipelines.sync_prices
+          python -m commodity_forecasting.pipelines.serving.sync_prices
 
-          python -m commodity_forecasting.pipelines.batch_forecast
+          python -m commodity_forecasting.pipelines.serving.batch_forecast
 
-          python -m commodity_forecasting.pipelines.log_monitoring
+          python -m commodity_forecasting.pipelines.monitoring.log_monitoring
 
-          python -m commodity_forecasting.pipelines.promote_model --apply
+          python -m commodity_forecasting.pipelines.registry.promote_model --apply
 
-          python -m commodity_forecasting.pipelines.retrain_model --apply --device cpu
+          python -m commodity_forecasting.pipelines.training.retrain_model --apply --device cpu
 
-          python -m commodity_forecasting.pipelines.promote_model --activate-latest
+          python -m commodity_forecasting.pipelines.registry.promote_model --activate-latest

@@ -29,7 +29,7 @@ from commodity_forecasting.features.targets import (
     summarize_splits,
 )
 
-from commodity_forecasting.pipelines.prepare_data import (
+from commodity_forecasting.pipelines.data.prepare_data import (
     compare_csv,
 )
 

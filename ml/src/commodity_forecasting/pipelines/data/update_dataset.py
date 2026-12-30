@@ -369,7 +369,7 @@ def main():
         run(
             sys.executable,
             "-m",
-            "commodity_forecasting.pipelines.prepare_data",
+            "commodity_forecasting.pipelines.data.prepare_data",
             "--raw-dir",
             preview,
             "--output-dir",
@@ -380,7 +380,7 @@ def main():
         run(
             sys.executable,
             "-m",
-            "commodity_forecasting.pipelines.build_dataset",
+            "commodity_forecasting.pipelines.data.build_dataset",
             "--input",
             processed / "cleaned_prices.csv.gz",
             "--output-dir",
